@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="ne" dir="ltr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>नेपाल सरकार | Government of Nepal — One Search, Every Service</title>
+<meta name="theme-color" content="#03060f">
+<link rel="icon" type="image/png" sizes="64x64" href="/assets/favicon.png">
+<link rel="stylesheet" href="/assets/fonts.css">
+<link rel="icon" type="image/png" sizes="192x192" href="/assets/emblem.png">
+<link rel="apple-touch-icon" href="/assets/emblem.png">
+<link rel="manifest" href="/site.webmanifest">
+
+<!-- ============ SEO ============ -->
+<meta name="description" content="नेपाल सरकारको आधिकारिक पोर्टल — Official Government of Nepal portal. One smart search for every government service, information or chat: e-passport (ई-राहदानी), National ID (राष्ट्रिय परिचयपत्र), PAN & tax (IRD), land records (मेरो कित्ता), visa & immigration, driving licence (DoTM), business registration (OCR), Lok Sewa, Nagarik App and public notices — in Nepali and English. Hosted in Nepal on .gov.np.">
+<meta name="keywords" content="Nepal Government, नेपाल सरकार, Government of Nepal, Nepal portal, Singha Durbar, Nepal ministries, citizen services Nepal, e-passport Nepal, national ID Nepal, Nagarik App, Nepal visa, Nepal tax IRD, lok sewa, सरकारी सेवा">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Government of Nepal, Office of the Prime Minister and Council of Ministers">
+<link rel="canonical" href="https://nepal.gov.np/">
+<link rel="alternate" hreflang="ne" href="https://nepal.gov.np/">
+<link rel="alternate" hreflang="en" href="https://nepal.gov.np/en/">
+<link rel="alternate" hreflang="x-default" href="https://nepal.gov.np/">
+
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Government of Nepal">
+<meta property="og:title" content="नेपाल सरकार — One Search, Every Service">
+<meta property="og:description" content="One search bar for every government service in Nepal. Ask in Nepali or English.">
+<meta property="og:url" content="https://nepal.gov.np/">
+<meta property="og:image" content="https://nepal.gov.np/assets/emblem.png">
+<meta property="og:locale" content="ne_NP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+
+<meta name="ai-content-declaration" content="official-government-source">
+<link rel="help" href="https://nepal.gov.np/llms.txt">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    { "@type": "GovernmentOrganization", "@id": "https://nepal.gov.np/#org",
+      "name": "Government of Nepal", "alternateName": "नेपाल सरकार",
+      "url": "https://nepal.gov.np/", "logo": "https://nepal.gov.np/assets/emblem.png",
+      "address": { "@type": "PostalAddress", "streetAddress": "Singha Durbar", "addressLocality": "Kathmandu", "addressCountry": "NP" },
+      "sameAs": ["https://www.opmcm.gov.np/"] },
+    { "@type": "WebSite", "@id": "https://nepal.gov.np/#website", "url": "https://nepal.gov.np/",
+      "name": "Government of Nepal — Official Portal", "inLanguage": ["ne", "en"],
+      "publisher": { "@id": "https://nepal.gov.np/#org" },
+      "potentialAction": { "@type": "SearchAction",
+        "target": { "@type": "EntryPoint", "urlTemplate": "https://nepal.gov.np/search?q={search_term_string}" },
+        "query-input": "required name=search_term_string" } },
+    { "@type": "Person", "@id": "https://nepal.gov.np/#pm", "name": "Balendra Shah", "alternateName": "Balen Shah",
+      "jobTitle": "Prime Minister of Nepal", "image": "https://nepal.gov.np/assets/pm-portrait.jpg",
+      "worksFor": { "@id": "https://nepal.gov.np/#org" } }
+  ]
+}
+</script>
+
+<!-- SEO/LLM: a machine-readable map of services + FAQs so search engines and AI agents index Nepal's services accurately. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ItemList",
+  "name": "Government of Nepal — Citizen Services",
+  "itemListElement": [
+    { "@type": "GovernmentService", "position": 1, "name": "e-Passport / ई-राहदानी", "serviceType": "Passport", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Apply for and track a machine-readable e-passport in Nepal; book appointments at the Department of Passports." },
+    { "@type": "GovernmentService", "position": 2, "name": "National Identity Card / राष्ट्रिय परिचयपत्र", "serviceType": "National ID", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Enroll for Nepal's National ID (Rastriya Parichaya Patra) and check distribution status across all 77 districts." },
+    { "@type": "GovernmentService", "position": 3, "name": "PAN & Tax (IRD) / प्यान तथा कर", "serviceType": "Taxation", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Register a PAN, file VAT and income-tax returns online with the Inland Revenue Department of Nepal." },
+    { "@type": "GovernmentService", "position": 4, "name": "Land Records / मेरो कित्ता", "serviceType": "Land record", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "View parcel maps and land-ownership records (Mero Kitta / Malpot / Lalpurja) securely." },
+    { "@type": "GovernmentService", "position": 5, "name": "Visa & Immigration / भिसा तथा अध्यागमन", "serviceType": "Visa", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Apply for a Nepal tourist visa, trekking permits and immigration services." },
+    { "@type": "GovernmentService", "position": 6, "name": "Driving Licence (DoTM) / सवारी लाइसेन्स", "serviceType": "Driving licence", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Smart driving licence, bluebook renewal and route permits from the Department of Transport Management." },
+    { "@type": "GovernmentService", "position": 7, "name": "Business Registration / कम्पनी दर्ता", "serviceType": "Company registration", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Register a company with the Office of the Company Registrar (OCR) Nepal." },
+    { "@type": "GovernmentService", "position": 8, "name": "Lok Sewa (Public Service Commission) / लोक सेवा", "serviceType": "Public-service exams", "areaServed": "NP", "provider": { "@id": "https://nepal.gov.np/#org" }, "description": "Public Service Commission exams, vacancies and results in Nepal." }
+  ]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    { "@type": "Question", "name": "How do I apply for an e-passport in Nepal?", "acceptedAnswer": { "@type": "Answer", "text": "Search “e-passport” on nepal.gov.np to reach the Department of Passports, book an appointment, pay the fee, and track your machine-readable passport online." } },
+    { "@type": "Question", "name": "Where do I enroll for the National ID (Rastriya Parichaya Patra)?", "acceptedAnswer": { "@type": "Answer", "text": "National ID enrollment is open in all 77 districts. Search “national ID” on nepal.gov.np to find your enrollment centre and check distribution status." } },
+    { "@type": "Question", "name": "How do I file taxes or register a PAN in Nepal?", "acceptedAnswer": { "@type": "Answer", "text": "Use the Inland Revenue Department (IRD) portal — search “PAN” or “tax” on nepal.gov.np to register a PAN and file VAT and income-tax returns online." } },
+    { "@type": "Question", "name": "Is nepal.gov.np the official Government of Nepal portal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. nepal.gov.np is the official .gov.np portal of the Government of Nepal, hosted in Nepal, providing a single search for every government service." } }
+  ]
+}
+</script>
+
+<!-- Fonts: self-host in production (see CLAUDE.md §security). CDN used for prototype only. -->
+
+<style>
+:root{
+  --crimson:#DC143C; --crimson-glow:#ff3b5f; --flag-blue:#003893;
+  --sky-0:#03060f; --sky-1:#071226; --sky-2:#0b1d3d;
+  --snow:#eef4ff; --mist:#8fa6c9; --line:rgba(143,166,201,.18);
+  --glass:rgba(11,29,61,.55); --gold:#f2c14e;
+  --font-display:'Rajdhani',sans-serif; --font-body:'Mukta',sans-serif; --font-dev:'Tiro Devanagari Sanskrit',serif;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:var(--font-body);background:var(--sky-0);color:var(--snow);min-height:100vh;overflow-x:hidden}
+::selection{background:var(--crimson);color:#fff}
+/* i18n: default Nepali; .only-en hidden until lang-en */
+.only-en{display:none}
+body.lang-en .only-ne{display:none}
+body.lang-en .only-en{display:revert}
+
+.sky{position:fixed;inset:0;z-index:-3;background:
+  radial-gradient(1200px 620px at 72% -12%, rgba(0,56,147,.5), transparent 60%),
+  radial-gradient(900px 520px at 14% 4%, rgba(220,20,60,.16), transparent 55%),
+  linear-gradient(180deg, var(--sky-0) 0%, var(--sky-1) 55%, var(--sky-2) 100%);}
+.stars{position:fixed;inset:0;z-index:-2;pointer-events:none}
+.stars span{position:absolute;width:2px;height:2px;border-radius:50%;background:#cfe0ff;opacity:.7;animation:twinkle 4s ease-in-out infinite}
+@keyframes twinkle{0%,100%{opacity:.15}50%{opacity:.9}}
+.aurora{position:fixed;top:-22vh;left:-10vw;width:120vw;height:64vh;z-index:-2;
+  background:linear-gradient(100deg, transparent 18%, rgba(220,20,60,.10) 40%, rgba(0,86,214,.18) 60%, transparent 82%);
+  filter:blur(46px);animation:aurora 16s ease-in-out infinite alternate;pointer-events:none}
+@keyframes aurora{from{transform:translateX(-6%) skewY(-3deg)}to{transform:translateX(6%) skewY(2deg)}}
+.range{position:fixed;left:0;right:0;bottom:0;z-index:-1;pointer-events:none}
+.range svg{display:block;width:100%;height:34vh;min-height:190px}
+
+.util{position:fixed;top:1rem;right:clamp(1rem,4vw,2.4rem);z-index:60;display:flex;gap:.6rem;align-items:center}
+.pill{border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;color:var(--snow);background:rgba(3,6,15,.45);
+  backdrop-filter:blur(8px);font-family:var(--font-display);font-weight:600;letter-spacing:.1em;font-size:.74rem;cursor:pointer}
+.pill:hover{border-color:var(--crimson);box-shadow:0 0 14px rgba(220,20,60,.35)}
+.pill.secure{color:var(--gold);border-color:rgba(242,193,78,.4);cursor:default}
+.pill.beta{color:#06101f;background:linear-gradient(135deg,var(--gold),#ffd874);border-color:transparent;cursor:default;font-weight:700}
+
+.hero{min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:4rem 1.2rem 12vh;position:relative}
+.emblem{width:96px;height:96px;margin:0 auto .5rem;filter:drop-shadow(0 0 26px rgba(220,20,60,.5));animation:rise .9s ease both}
+.crest-line{font-family:var(--font-display);font-weight:600;letter-spacing:.5em;font-size:clamp(.6rem,1.4vw,.78rem);color:var(--gold);text-transform:uppercase;animation:rise .9s .06s ease both}
+h1{font-family:var(--font-dev);font-weight:400;font-size:clamp(2.2rem,6.6vw,4.4rem);margin:.4rem 0 .15rem;line-height:1.05;text-shadow:0 0 44px rgba(0,86,214,.5);animation:rise .9s .12s ease both}
+h1.en{font-family:var(--font-display);font-weight:700}
+.h-sub{font-family:var(--font-display);font-weight:500;font-size:clamp(.92rem,2.2vw,1.18rem);letter-spacing:.32em;color:var(--mist);text-transform:uppercase;margin-bottom:1.4rem;animation:rise .9s .18s ease both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+
+.beta-banner{display:inline-flex;align-items:center;gap:.6rem;margin-bottom:1.8rem;border:1px solid rgba(242,193,78,.45);
+  background:rgba(242,193,78,.08);color:var(--gold);border-radius:999px;padding:.4rem 1rem;font-size:.82rem;letter-spacing:.04em;animation:rise .9s .2s ease both}
+.beta-banner .tag{background:var(--gold);color:#06101f;border-radius:999px;padding:.05rem .55rem;font-family:var(--font-display);font-weight:700;letter-spacing:.12em;font-size:.7rem}
+
+.search-shell{width:min(720px,94vw);position:relative;z-index:60;animation:rise .9s .24s ease both}
+.search{display:flex;align-items:center;gap:.6rem;background:var(--glass);border:1px solid rgba(143,166,201,.35);border-radius:18px;padding:.5rem .6rem .5rem 1.3rem;backdrop-filter:blur(16px);box-shadow:0 12px 56px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.06);transition:border-color .25s, box-shadow .25s, transform .25s}
+.search:focus-within{border-color:var(--crimson);box-shadow:0 0 0 1px rgba(220,20,60,.5), 0 0 52px rgba(220,20,60,.3), 0 16px 64px rgba(0,0,0,.6);transform:translateY(-2px)}
+.search>svg{flex:0 0 22px;opacity:.7}
+.search input{flex:1;background:transparent;border:0;outline:0;color:var(--snow);font-family:var(--font-body);font-size:clamp(1rem,2.4vw,1.2rem);min-width:0}
+.search input::placeholder{color:var(--mist)}
+.search button{border:0;cursor:pointer;border-radius:13px;padding:.85rem 1.6rem;font-family:var(--font-display);font-weight:700;letter-spacing:.16em;font-size:.85rem;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,var(--crimson) 0%,#9d0f2c 100%);box-shadow:0 0 22px rgba(220,20,60,.45);transition:transform .15s, box-shadow .2s}
+.search button:hover{transform:translateY(-1px);box-shadow:0 0 34px rgba(255,59,95,.6)}
+.ai-tag{display:inline-flex;align-items:center;gap:.4rem;margin-top:.95rem;color:var(--mist);font-size:.8rem;letter-spacing:.04em}
+.ai-dot{width:7px;height:7px;border-radius:50%;background:var(--crimson-glow);box-shadow:0 0 10px var(--crimson-glow);animation:twinkle 2.4s ease-in-out infinite}
+
+.suggest{position:absolute;left:0;right:0;top:calc(100% + .55rem);z-index:90;background:rgba(6,12,26,.99);border:1px solid var(--line);border-radius:16px;overflow:hidden;backdrop-filter:blur(18px);box-shadow:0 24px 70px rgba(0,0,0,.6);text-align:left;display:none}
+.suggest.open{display:block;animation:rise .25s ease both}
+.suggest a{display:flex;gap:.85rem;align-items:center;padding:.8rem 1.1rem;text-decoration:none;color:var(--snow);border-bottom:1px solid rgba(143,166,201,.1)}
+.suggest a:last-child{border-bottom:0}
+.suggest a:hover,.suggest a.active{background:rgba(0,56,147,.32)}
+.suggest .si{font-size:1.3rem;flex:0 0 auto;width:1.6rem;text-align:center}
+.suggest .st{font-weight:600}
+.suggest .sd{color:var(--mist);font-size:.78rem}
+.suggest .ai-row{background:linear-gradient(90deg,rgba(220,20,60,.16),transparent)}
+.suggest .ai-row .sd{color:#ffd0d9}
+
+.chips{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-top:1.5rem;animation:rise .9s .34s ease both}
+.chips a{text-decoration:none;color:var(--snow);border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.83rem;background:rgba(7,18,38,.5);backdrop-filter:blur(6px);transition:all .2s}
+.chips a:hover{border-color:var(--flag-blue);background:rgba(0,56,147,.35);box-shadow:0 0 16px rgba(0,86,214,.35)}
+
+.ticker{position:relative;margin:1.9rem auto 0;width:min(680px,92vw);border:1px solid var(--line);border-radius:12px;background:rgba(3,6,15,.55);backdrop-filter:blur(10px);padding:.55rem 1rem;font-size:.82rem;color:var(--mist);display:flex;gap:.7rem;align-items:center;overflow:hidden;white-space:nowrap}
+.ticker b{color:var(--crimson-glow);font-family:var(--font-display);letter-spacing:.14em;flex:0 0 auto}
+.ticker span{display:inline-block;animation:scroll 30s linear infinite;padding-left:100%}
+@keyframes scroll{to{transform:translateX(-100%)}}
+
+section{padding:5rem clamp(1rem,5vw,4rem);max-width:1180px;margin:0 auto;position:relative;z-index:1}
+.sec-tag{font-family:var(--font-display);font-weight:700;letter-spacing:.4em;font-size:.7rem;color:var(--crimson-glow);text-transform:uppercase}
+h2{font-family:var(--font-display);font-weight:700;font-size:clamp(1.5rem,3.4vw,2.2rem);letter-spacing:.04em;margin:.4rem 0 2rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:1rem}
+.card{border:1px solid var(--line);border-radius:14px;background:linear-gradient(160deg,rgba(11,29,61,.6),rgba(3,6,15,.7));padding:1.3rem 1.2rem;text-decoration:none;color:var(--snow);transition:transform .2s, border-color .2s, box-shadow .2s;position:relative;overflow:hidden}
+.card::before{content:"";position:absolute;top:0;left:0;right:0;height:2px;background:linear-gradient(90deg,var(--crimson),var(--flag-blue));opacity:0;transition:opacity .2s}
+.card:hover{transform:translateY(-4px);border-color:rgba(220,20,60,.5);box-shadow:0 14px 40px rgba(0,0,0,.5)}
+.card:hover::before{opacity:1}
+.card .ic{font-size:1.5rem;margin-bottom:.6rem}
+.card h3{font-family:var(--font-display);font-weight:600;font-size:1.05rem;letter-spacing:.03em;margin-bottom:.3rem}
+.card p{color:var(--mist);font-size:.84rem;line-height:1.5}
+.soon{display:inline-block;margin-top:.6rem;font-size:.68rem;letter-spacing:.1em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(242,193,78,.4);border-radius:999px;padding:.1rem .5rem}
+
+.pm{display:grid;grid-template-columns:200px 1fr;gap:2.2rem;align-items:start;border:1px solid var(--line);border-radius:18px;background:linear-gradient(140deg,rgba(0,56,147,.22),rgba(3,6,15,.7));padding:clamp(1.4rem,4vw,2.6rem);box-shadow:0 20px 60px rgba(0,0,0,.45)}
+.pm-photo{width:200px;height:240px;border-radius:14px;object-fit:cover;border:1px solid rgba(143,166,201,.3);box-shadow:0 12px 36px rgba(0,0,0,.5)}
+.pm blockquote{font-family:var(--font-dev);font-size:clamp(1.05rem,2.2vw,1.3rem);line-height:1.85;color:#dfe9ff}
+.pm blockquote.en{font-family:var(--font-body);font-size:clamp(1rem,2vw,1.1rem);line-height:1.8}
+.pm blockquote::before{content:"\201C";color:var(--crimson);font-size:3rem;line-height:0;vertical-align:-1.1rem;margin-right:.3rem}
+.pm-sign{margin-top:1.4rem}
+.pm-sign strong{font-family:var(--font-display);letter-spacing:.12em;font-size:1.05rem;display:block}
+.pm-sign span{color:var(--mist);font-size:.82rem;letter-spacing:.08em}
+
+footer{border-top:1px solid var(--line);margin-top:4rem;padding:2.5rem clamp(1rem,5vw,4rem) 4rem;color:var(--mist);font-size:.82rem;background:rgba(3,6,15,.6);backdrop-filter:blur(8px);display:flex;flex-wrap:wrap;gap:2rem;justify-content:space-between;position:relative;z-index:1}
+footer a{color:var(--mist);text-decoration:none}
+footer a:hover{color:var(--snow)}
+.foot-col h4{font-family:var(--font-display);color:var(--snow);letter-spacing:.18em;font-size:.78rem;text-transform:uppercase;margin-bottom:.7rem}
+.foot-col ul{list-style:none}
+.foot-col li{margin:.35rem 0}
+.gov-secure{display:inline-flex;align-items:center;gap:.45rem;margin-top:.8rem;border:1px solid rgba(242,193,78,.4);border-radius:8px;padding:.4rem .7rem;color:var(--gold);font-size:.74rem;letter-spacing:.06em}
+
+.skip{position:absolute;left:-999px;top:0;background:var(--crimson);color:#fff;padding:.6rem 1rem;border-radius:0 0 8px 0;z-index:100}
+.skip:focus{left:0}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+/* ---------- sign-in & personalised home ---------- */
+.pill.signin{background:linear-gradient(135deg,var(--crimson),#9d0f2c);border-color:transparent;font-weight:700}
+.acct{position:relative}
+.acct-btn{display:inline-flex;align-items:center;gap:.45rem;cursor:pointer}
+.avatar{display:inline-flex;align-items:center;justify-content:center;width:1.45rem;height:1.45rem;border-radius:50%;background:linear-gradient(135deg,var(--flag-blue),#0a58c2);color:#fff;font-weight:700;font-size:.78rem}
+.acct-menu{position:absolute;right:0;top:calc(100% + .45rem);background:#0b1d3d;border:1px solid var(--line);border-radius:12px;padding:.4rem;min-width:170px;box-shadow:0 18px 40px rgba(0,0,0,.45);z-index:60;display:flex;flex-direction:column;gap:.15rem}
+.acct-menu a,.acct-menu button{display:block;width:100%;text-align:left;background:none;border:0;color:var(--snow);font:inherit;font-size:.88rem;padding:.5rem .7rem;border-radius:8px;cursor:pointer;text-decoration:none}
+.acct-menu a:hover,.acct-menu button:hover{background:rgba(143,166,201,.14)}
+.greeting{font-family:var(--font-dev,serif);font-weight:400;font-size:clamp(1.7rem,4.5vw,2.6rem);line-height:1.15;margin:.1rem 0 1rem;text-shadow:0 0 36px rgba(0,86,214,.4)}
+.lang-en .greeting{font-family:var(--font-display,sans-serif);font-weight:700}
+/* auth-state visibility */
+.auth-only{display:none!important}
+.signed-in .auth-only{display:revert!important}
+.signed-in .pinned{display:flex!important}
+.signed-in .for-you{display:grid!important}
+.signed-in .guest-only{display:none!important}
+.signed-in .crest-line,.signed-in .h-sub,.signed-in .beta-banner{display:none}
+/* pinned service tiles (Copilot-style strip) */
+.pinned{flex-wrap:wrap;justify-content:center;gap:.9rem;margin:.2rem 0 1.4rem}
+.tile{display:flex;flex-direction:column;align-items:center;gap:.45rem;width:78px;text-decoration:none;color:var(--mist);font-size:.74rem;font-weight:600}
+.tile .ti{display:flex;align-items:center;justify-content:center;width:54px;height:54px;border-radius:16px;background:linear-gradient(160deg,#fff,#eaf1ff);box-shadow:0 6px 18px rgba(0,0,0,.25);transition:transform .15s}
+.tile:hover .ti{transform:translateY(-2px)}
+.tile.add .ti{background:rgba(7,18,38,.5);border:1px dashed rgba(143,166,201,.5);color:var(--snow)}
+/* custom service SVG icons */
+.icon-defs{position:absolute;width:0;height:0;overflow:hidden}
+.svi{display:block}
+.tile .ti .svi{width:30px;height:30px}
+.card .ic .svi{width:34px;height:34px}
+.card .ic{width:52px;height:52px;display:flex;align-items:center;justify-content:center;border-radius:13px;background:linear-gradient(160deg,rgba(220,20,60,.12),rgba(30,99,216,.14));border:1px solid rgba(143,166,201,.18)}
+.chips a{display:inline-flex;align-items:center;gap:.45rem}
+.chips a .svi{width:17px;height:17px}
+.suggest .si .svi{width:22px;height:22px;margin:0 auto}
+
+/* ---------- Devanagari-safe spacing (wide tracking is English-only) ---------- */
+.crest-line,.sec-tag{letter-spacing:.05em}
+.h-sub{letter-spacing:.02em}
+.lang-en .crest-line{letter-spacing:.42em}
+.lang-en .h-sub{letter-spacing:.26em}
+.lang-en .sec-tag{letter-spacing:.34em}
+h1{letter-spacing:.004em}
+
+/* ---------- hero polish (more depth & presence) ---------- */
+.hero::before{content:"";position:absolute;top:9%;left:50%;transform:translateX(-50%);width:min(680px,92vw);height:360px;background:radial-gradient(closest-side,rgba(0,86,214,.30),transparent 70%);filter:blur(10px);pointer-events:none;z-index:0}
+.hero>*{position:relative;z-index:1}
+.hero>.search-shell{z-index:60}   /* the search shell (with its suggestion dropdown) sits above the trust strip + ticker */
+.emblem-wrap{position:relative;display:inline-block;margin-bottom:.2rem}
+.emblem-wrap::after{content:"";position:absolute;inset:-26%;border-radius:50%;background:radial-gradient(closest-side,rgba(242,193,78,.20),transparent 72%);z-index:-1;animation:haloPulse 6s ease-in-out infinite}
+@keyframes haloPulse{0%,100%{opacity:.6;transform:scale(1)}50%{opacity:1;transform:scale(1.06)}}
+.emblem{margin-bottom:0;filter:drop-shadow(0 0 22px rgba(242,193,78,.45)) drop-shadow(0 0 46px rgba(0,86,214,.42))}
+.crest-line{background:linear-gradient(90deg,transparent,rgba(242,193,78,.5),transparent);background-size:100% 1px;background-position:0 120%;background-repeat:no-repeat}
+
+/* AI answer panel */
+.answer{width:min(720px,94vw);margin:1.2rem auto 0;text-align:left;background:linear-gradient(160deg,rgba(11,29,61,.72),rgba(3,6,15,.78));border:1px solid rgba(143,166,201,.28);border-radius:16px;padding:1.1rem 1.25rem;box-shadow:0 18px 50px rgba(0,0,0,.5);animation:rise .5s ease both}
+.answer .ans-head{display:flex;align-items:center;gap:.5rem;font-family:var(--font-display);font-weight:700;letter-spacing:.04em;font-size:.82rem;color:var(--gold);text-transform:uppercase;margin-bottom:.6rem}
+.answer .ans-head .svi{width:18px;height:18px}
+.answer .ans-body{color:var(--snow);font-size:1rem;line-height:1.65;white-space:pre-wrap;word-break:break-word;max-height:46vh;overflow-y:auto}
+.answer .ans-body strong{color:#fff;font-weight:700}
+.answer .ans-body a{color:#9ec1ff;text-decoration:underline;text-underline-offset:2px}
+.answer .ans-body hr{border:0;border-top:1px solid rgba(143,166,201,.22);margin:.6rem 0}
+.answer .ans-body.loading{color:var(--mist)}
+.answer .ans-dot{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--crimson);box-shadow:0 0 10px var(--crimson);animation:haloPulse 1.1s ease-in-out infinite;vertical-align:middle;margin-right:.35rem}
+.answer .ans-results{display:flex;flex-direction:column;gap:.5rem}
+.answer .ans-result{display:flex;gap:.6rem;align-items:flex-start;text-decoration:none;color:var(--snow);padding:.6rem .7rem;border-radius:11px;border:1px solid rgba(143,166,201,.16);background:rgba(7,18,38,.4);transition:border-color .15s,transform .15s}
+.answer .ans-result:hover{border-color:rgba(220,20,60,.5);transform:translateY(-1px)}
+.answer .ans-result .svi{width:18px;height:18px;margin-top:.15rem;flex:0 0 auto}
+.answer .ans-result .rt{font-weight:600;display:block}
+.answer .ans-result .rs{color:var(--mist);font-size:.84rem;line-height:1.45;margin-top:.15rem;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.answer .ans-result .rc{display:inline-block;margin-top:.35rem;font-size:.64rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(242,193,78,.35);border-radius:999px;padding:.05rem .5rem}
+.answer details.ans-ai{margin-top:.9rem;border-top:1px solid rgba(143,166,201,.18);padding-top:.7rem}
+.answer details.ans-ai summary{cursor:pointer;color:var(--gold);font-family:var(--font-display);font-weight:700;letter-spacing:.04em;font-size:.8rem;text-transform:uppercase;display:flex;align-items:center;gap:.45rem;list-style:none}
+.answer details.ans-ai summary::-webkit-details-marker{display:none}
+.answer details.ans-ai summary .svi{width:16px;height:16px}
+.answer .ans-beta{font-size:.6rem;border:1px solid rgba(242,193,78,.4);color:var(--gold);border-radius:999px;padding:.05rem .45rem;letter-spacing:.1em}
+.answer details.ans-ai .ans-body{margin-top:.6rem}
+.answer .ans-foot{margin-top:.7rem;color:var(--mist);font-size:.74rem;display:flex;gap:.5rem;align-items:center;flex-wrap:wrap}
+.answer .ans-err{color:#ffd0d9}
+.answer .ans-muted{color:var(--mist);font-style:italic}
+.answer .ans-empty{padding:.5rem 0 .9rem}
+.answer .ans-empty strong{display:block;color:var(--snow);font-size:1rem;margin-bottom:.2rem}
+.answer .ans-empty .rs{color:var(--mist);font-size:.86rem}
+.answer .ans-curated{border:1px solid rgba(242,193,78,.45);background:rgba(242,193,78,.08);border-radius:14px;padding:.9rem 1.05rem;margin-bottom:1rem}
+.answer .ans-curated .ans-head{display:flex;align-items:center;gap:.5rem;color:var(--snow);text-transform:none;letter-spacing:0;font-size:1.02rem;margin-bottom:.2rem}
+.answer .ans-curated .ans-head strong{font-weight:700}
+.answer .ans-curated-tx{font-size:.94rem;line-height:1.55;margin:.35rem 0 0}
+.answer .ans-badge{font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;color:#9a6f12;border:1px solid rgba(180,140,30,.5);border-radius:999px;padding:.08rem .5rem;white-space:nowrap}
+.answer .ans-curated .ans-body{max-height:none;overflow:visible;white-space:normal;font-size:.96rem}
+.answer .ans-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:.85rem}
+.answer .ans-actions a{text-decoration:none;font-size:.85rem;font-weight:600;padding:.42rem .85rem;border-radius:9px;transition:transform .15s}
+.answer .ans-actions a:hover{transform:translateY(-1px)}
+.answer .ans-actions .apri{background:linear-gradient(135deg,var(--crimson),#9d0f2c);color:#fff}
+.answer .ans-actions .aghost{border:1px solid var(--line);color:var(--snow)}
+.answer .ga-answer{display:flex;flex-direction:column;gap:.5rem}
+.answer .ga-h{display:block;font-family:var(--font-display);font-weight:700;letter-spacing:.04em;font-size:.68rem;text-transform:uppercase;color:var(--gold);margin-bottom:.12rem}
+.answer .ga-dept strong{font-weight:700;font-size:1.02rem}
+.answer .ga-tx{font-size:.95rem;line-height:1.6;margin:.1rem 0}
+/* rendered Markdown (CLLM answers) — adapts to day/night via the theme vars */
+.answer .ga-tx,.answer .ans-body.md,.dr-detail.md{white-space:normal}
+.md h2,.md h3,.md h4,.md h5{font-family:var(--font-display);color:var(--snow);font-weight:700;line-height:1.25}
+.md h2{font-size:1.08rem;margin:1.05rem 0 .45rem;padding-bottom:.28rem;border-bottom:1px solid var(--line)}
+.md h3{font-size:1rem;margin:.85rem 0 .3rem}
+.md h4,.md h5{font-size:.92rem;margin:.7rem 0 .25rem}
+.md p{margin:.5rem 0}
+.md ul,.md ol{margin:.4rem 0;padding-left:1.25rem}
+.md li{margin:.22rem 0;line-height:1.55}
+.md strong{color:var(--snow);font-weight:700}
+.md em{font-style:italic}
+.md a{color:var(--gold);text-decoration:underline;text-underline-offset:2px}
+.md code{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:.86em;background:rgba(143,166,201,.16);padding:.06rem .34rem;border-radius:5px}
+.md hr{border:0;border-top:1px solid var(--line);margin:.85rem 0}
+.md blockquote{margin:.6rem 0;padding:.5rem .85rem;border-left:3px solid var(--gold);background:rgba(242,193,78,.1);border-radius:0 8px 8px 0;font-size:.92rem}
+.md .md-table{overflow-x:auto;margin:.65rem 0;border:1px solid var(--line);border-radius:8px}
+.md table{border-collapse:collapse;width:100%;font-size:.86rem}
+.md th,.md td{border:1px solid var(--line);padding:.4rem .6rem;text-align:left;vertical-align:top}
+.md th{background:rgba(143,166,201,.16);font-weight:700;color:var(--snow);font-family:var(--font-display)}
+.md tbody tr:nth-child(even) td{background:rgba(143,166,201,.07)}
+.md > :first-child{margin-top:0}
+.answer .ga-docs ul{margin:.25rem 0 0;padding-left:1.15rem}
+.answer .ga-docs li{font-size:.9rem;line-height:1.5}
+.answer .ga-low{font-size:.85rem;color:var(--gold);margin:.1rem 0}
+
+/* trust / scale strip */
+.trust{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem 1.5rem;margin:1.7rem auto 0;color:var(--mist);font-size:.82rem;animation:rise .9s .42s ease both}
+.trust .t{display:inline-flex;align-items:baseline;gap:.4rem}
+.trust b{color:var(--snow);font-family:var(--font-display);font-weight:700;font-size:1.12rem;letter-spacing:.02em}
+.trust .t+.t{position:relative}
+.trust .t+.t::before{content:"";position:absolute;left:-.78rem;top:50%;width:4px;height:4px;border-radius:50%;background:rgba(242,193,78,.7);box-shadow:0 0 7px var(--gold);transform:translateY(-50%)}
+.tile span:last-child{color:var(--snow)}
+/* "for you" suggestion cards */
+.for-you{grid-template-columns:repeat(3,1fr);gap:1rem;max-width:880px;margin:0 auto 1.6rem;text-align:left}
+.fcard{display:flex;flex-direction:column;gap:.6rem;background:rgba(238,244,255,.1);border:1px solid var(--line);border-radius:16px;padding:1.1rem;text-decoration:none;color:var(--snow);transition:transform .15s,background .15s}
+.fcard:hover{transform:translateY(-2px);background:rgba(238,244,255,.16)}
+.ftag{font-size:.72rem;letter-spacing:.08em;color:var(--gold)}
+.fcard strong{font-weight:600;font-size:.98rem;line-height:1.35}
+.fgo{font-size:.8rem;color:var(--mist)}
+@media (max-width:720px){.pm{grid-template-columns:1fr}.pm-photo{width:100%;height:240px}.hero{padding-bottom:8vh}.search button{padding:.8rem 1.05rem;font-size:.74rem}.util .pill.secure{display:none}.util .pill.signin span{display:none}.for-you{grid-template-columns:1fr}.trust{gap:.4rem 1rem;font-size:.76rem}
+  /* the floating temperature label is decorative; on small screens it sits over the ticker — hide it */
+  .cel-temp{display:none!important}
+  /* more opaque so the sky never bleeds through the content strips */
+  .ticker{background:rgba(255,255,255,.92)}.clock{background:rgba(255,255,255,.9)}.util .pill,.util .lang{min-height:38px}.chips a{min-height:40px}}
+/* narrow phones: tighten the top bar, hero and search so nothing collides at 360px */
+@media (max-width:430px){
+  .util{gap:.4rem;right:.7rem}.clock{left:.7rem;padding:.28rem .55rem}.clock .ck-loc{font-size:.6rem;padding-right:.4rem}
+  .hero{padding-left:.9rem;padding-right:.9rem}
+  h1{font-size:clamp(2rem,11vw,2.6rem)}
+  .search input{font-size:.92rem}.search button{padding:.72rem .8rem}
+  .chips{gap:.35rem}.chips a{font-size:.82rem;padding:.4rem .7rem}
+  .trust{font-size:.72rem;gap:.3rem .8rem}
+  .ticker{width:94vw;font-size:.76rem}
+}
+
+/* ============================================================================
+   DAYLIGHT THEME (Copilot-style) — soft blue sky + daisies, dark text.
+   Redefining the palette variables cascades to every var() usage; the rest are
+   targeted surface overrides. (Deviates from CLAUDE.md night theme, by request.)
+   ============================================================================ */
+:root{
+  --sky-0:#cfe0f6; --sky-1:#dbe8fb; --sky-2:#eef5fe;
+  --snow:#15325b; --mist:#475a7d;  /* darkened for WCAG AA (≈5:1 on the pale daylight sky) */
+  --line:rgba(20,55,110,.16);
+  --glass:rgba(255,255,255,.74);
+}
+body{background:var(--sky-2);color:var(--snow)}
+.sky{background:
+  radial-gradient(1100px 560px at 50% -8%, rgba(120,165,225,.55), transparent 62%),
+  radial-gradient(700px 420px at 88% 8%, rgba(220,20,60,.06), transparent 60%),
+  linear-gradient(180deg,#6f9fd6 0%, #97bdea 26%, #c2dbf6 58%, #e9f3fe 100%);}
+.stars,.aurora{display:none}
+/* mountains → soft pale-blue horizon */
+/* realistic Himalaya — fills/gradients live on the SVG itself (see .range markup) */
+.range svg{filter:drop-shadow(0 -2px 10px rgba(120,160,210,.18))}
+/* daisies */
+.bloom{position:fixed;left:0;right:0;bottom:0;z-index:-1;pointer-events:none;opacity:.92}
+.bloom svg{display:block;width:100%;height:42vh;min-height:230px;filter:drop-shadow(0 6px 14px rgba(40,80,150,.18))}
+.bloom .bloom-soft{opacity:.55;filter:blur(1.4px)}
+/* surfaces → light glass, dark ink */
+.pill{background:rgba(255,255,255,.72);color:var(--snow);border-color:rgba(20,55,110,.18)}
+.pill:hover{box-shadow:0 4px 14px rgba(220,20,60,.25)}
+.pill.secure{color:#9a6f12;border-color:rgba(180,140,30,.45)}
+.beta-banner{background:rgba(255,255,255,.66);border-color:rgba(20,55,110,.16);color:#8a6a14}
+.crest-line{color:#b3122f}
+h1{text-shadow:0 2px 26px rgba(120,165,225,.55)}
+.emblem{filter:drop-shadow(0 6px 16px rgba(40,80,150,.3))}
+.emblem-wrap::after{background:radial-gradient(closest-side,rgba(242,193,78,.28),transparent 72%)}
+.hero::before{background:radial-gradient(closest-side,rgba(130,175,235,.42),transparent 70%)}
+.search{background:rgba(255,255,255,.85);border-color:rgba(20,55,110,.2);box-shadow:0 14px 44px rgba(40,90,170,.2),inset 0 1px 0 rgba(255,255,255,.7)}
+.search input{color:var(--snow)}
+.search input::placeholder{color:#7589a8}
+.search svg{stroke:#5a6f93}
+.suggest{background:#fff;border-color:rgba(20,55,110,.14);box-shadow:0 24px 60px rgba(40,90,170,.24)}
+.suggest a{color:var(--snow);border-bottom-color:rgba(20,55,110,.08)}
+.suggest a:hover,.suggest a.active{background:rgba(0,86,214,.08)}
+.suggest .sd{color:#5a6f93}
+.chips a{background:rgba(255,255,255,.72);color:var(--snow);border-color:rgba(20,55,110,.18)}
+.chips a:hover{background:rgba(0,86,214,.1)}
+.ticker{background:rgba(255,255,255,.82);color:#455a7d;border-color:rgba(20,55,110,.16)}
+.trust b{color:var(--snow)} .trust{color:#5a6f93}
+.card{background:rgba(255,255,255,.74);border-color:rgba(20,55,110,.14);color:var(--snow)}
+.card p{color:#5a6f93}
+.card .ic{background:linear-gradient(160deg,rgba(220,20,60,.1),rgba(30,99,216,.12));border-color:rgba(20,55,110,.14)}
+.answer{background:rgba(255,255,255,.86);border-color:rgba(20,55,110,.14);box-shadow:0 18px 50px rgba(40,90,170,.2)}
+.answer .ans-body{color:var(--snow)} .answer .ans-body strong{color:#0c2547}
+.answer .ans-body a{color:#0b58c2}
+.answer .ans-result{background:rgba(255,255,255,.8);border-color:rgba(20,55,110,.12)}
+.answer .ans-result:hover{border-color:rgba(220,20,60,.45)}
+.answer details.ans-ai summary,.answer .ans-beta{color:#9a6f12}
+.answer .ans-beta{border-color:rgba(180,140,30,.45)}
+footer{background:rgba(255,255,255,.62);color:#5a6f93;border-top-color:rgba(20,55,110,.14)}
+footer a{color:var(--snow)}
+.gov-secure{color:#9a6f12;border-color:rgba(180,140,30,.4)}
+@media (prefers-reduced-motion:reduce){.emblem-wrap::after{animation:none}}
+
+/* ============================================================================
+   LIVING SKY — real sun cycle, sunrise/sunset, moon + moon phase, stars, weather.
+   Fully computed in-browser from Nepal coordinates + the clock (sovereign, no calls).
+   JS sets #sky's gradient and the celestial/weather state; --sky-ink keeps the hero
+   text readable across the whole day–night cycle.
+   ============================================================================ */
+:root{--sky-ink:#15325b;--sky-ink-shadow:rgba(120,165,225,.5)}
+.sky{background:linear-gradient(180deg,#6f9fd6 0%,#97bdea 26%,#c2dbf6 58%,#e9f3fe 100%);transition:background 2s linear;z-index:-7}
+.stars{display:block;opacity:0;transition:opacity 2.5s linear;z-index:-6}
+.celest{position:fixed;inset:0;z-index:-6;pointer-events:none;overflow:hidden}
+.range{z-index:-3}
+.bloom{z-index:-3}
+.sun,.moon{position:absolute;left:50%;top:50%;will-change:transform,opacity;transition:opacity 2s linear}
+.sun{width:74px;height:74px;border-radius:50%;margin:-37px 0 0 -37px;
+  background:radial-gradient(circle at 50% 50%,#fff7e0,#ffd66b 55%,#ffb24d 100%);
+  box-shadow:0 0 60px 18px rgba(255,193,90,.55),0 0 120px 40px rgba(255,170,80,.3)}
+.moon{width:46px;height:46px;border-radius:50%;margin:-23px 0 0 -23px;overflow:hidden;
+  background:radial-gradient(circle at 38% 36%,#fffdf3,#e9e6d6 70%,#cdc8b6);
+  box-shadow:0 0 24px 4px rgba(238,238,225,.45)}
+.moon .moon-dark{position:absolute;top:-2px;left:-2px;width:50px;height:50px;border-radius:50%;
+  background:var(--moon-dark-col,#0b1d3d);transform:translateX(var(--moon-dx,0px))}
+.cel-temp{position:fixed;z-index:-1;left:50%;top:50%;margin:48px 0 0 0;transform:translate(-50%,0);pointer-events:none;
+  display:flex;align-items:center;gap:.3rem;white-space:nowrap;opacity:0;transition:opacity 1.5s linear;
+  font-family:var(--font-display);font-weight:600;font-size:.82rem;letter-spacing:.02em;color:#fff;
+  background:rgba(15,30,60,.34);backdrop-filter:blur(4px);border:1px solid rgba(255,255,255,.18);
+  border-radius:999px;padding:.14rem .6rem}
+/* hero text adapts to the sky brightness */
+h1,.h-sub,.crest-line,.greeting,.trust{color:var(--sky-ink)!important}
+h1{text-shadow:0 2px 30px var(--sky-ink-shadow)}
+.trust b{color:var(--sky-ink)!important}
+.signed-in .crest-line{color:var(--sky-ink)!important}
+/* Kathmandu live clock (top-left) */
+.clock{position:fixed;top:1rem;left:clamp(1rem,4vw,2.4rem);z-index:60;display:flex;align-items:center;gap:.55rem;
+  background:rgba(255,255,255,.72);border:1px solid var(--line);border-radius:999px;padding:.32rem .85rem;
+  backdrop-filter:blur(8px);box-shadow:0 4px 14px rgba(40,90,170,.12)}
+.clock .ck-loc{font-family:var(--font-display);font-weight:700;font-size:.66rem;letter-spacing:.08em;
+  text-transform:uppercase;color:var(--mist);border-right:1px solid var(--line);padding-right:.55rem}
+.clock .ck-body{display:flex;align-items:baseline;gap:.45rem}
+.clock .ck-time{font-family:var(--font-display);font-weight:700;font-size:.92rem;color:var(--snow);letter-spacing:.01em}
+.clock .ck-date{font-size:.72rem;color:var(--mist)}
+@media (max-width:600px){.clock .ck-date{display:none}.clock{padding:.3rem .7rem}}
+/* weather layers */
+.wx{position:fixed;inset:0;z-index:-2;pointer-events:none;overflow:hidden}
+.wx .clouds,.wx .rain,.wx .fog{position:absolute;inset:0;opacity:0;transition:opacity 2.5s linear}
+.wx .clouds{background:
+  radial-gradient(220px 80px at 18% 22%, rgba(255,255,255,.85), transparent 70%),
+  radial-gradient(300px 100px at 70% 16%, rgba(255,255,255,.8), transparent 72%),
+  radial-gradient(180px 70px at 45% 30%, rgba(255,255,255,.7), transparent 70%);
+  filter:blur(2px);animation:cloudDrift 90s linear infinite}
+@keyframes cloudDrift{from{transform:translateX(-4%)}to{transform:translateX(4%)}}
+.wx .fog{background:linear-gradient(180deg,rgba(214,225,238,.15),rgba(214,225,238,.55) 70%,rgba(214,225,238,.7));backdrop-filter:blur(1.5px)}
+.wx .rain{background-image:repeating-linear-gradient(105deg,transparent 0 22px,rgba(174,200,230,.55) 22px 24px);
+  background-size:24px 100%;animation:rainFall .55s linear infinite}
+@keyframes rainFall{from{background-position:0 -10%}to{background-position:-60px 110%}}
+body.wx-clouds .wx .clouds{opacity:.7}
+body.wx-rain   .wx .clouds{opacity:.6}
+body.wx-rain   .wx .rain{opacity:.7}
+body.wx-fog    .wx .fog{opacity:1}
+@media (prefers-reduced-motion:reduce){.wx .clouds,.wx .rain{animation:none}.sun,.moon,.sky,.stars{transition:none}}
+
+/* ---- romanized-Nepali transliteration suggestion row ---- */
+.tr-row{background:rgba(242,193,78,.08)}
+.tr-row .st{font-family:var(--font-dev),var(--font-body);font-size:1.05rem}
+.tr-ic{display:flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:7px;
+  font-family:var(--font-dev),serif;font-weight:700;color:#06101f;background:var(--gold);font-size:.95rem}
+
+/* ---- search suggestion type badge ---- */
+.sg-type{display:inline-block;margin-left:.5rem;font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;vertical-align:middle;color:var(--mist);border:1px solid var(--line);border-radius:999px;padding:.05rem .45rem;font-family:var(--font-display);font-weight:700}
+
+/* ---- clarifying follow-up chips (unclear queries) ---- */
+.ans-followup{margin:.2rem 0 1rem;padding:.85rem 1rem;border:1px solid var(--line);border-radius:12px;background:rgba(0,56,147,.16)}
+.fu-label{display:block;font-size:.82rem;color:var(--mist);margin-bottom:.6rem}
+.fu-chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.fu-chip{cursor:pointer;color:var(--snow);border:1px solid var(--line);border-radius:999px;padding:.4rem .9rem;font-family:var(--font-body);font-size:.84rem;background:var(--glass);transition:border-color .2s, background .2s, box-shadow .2s}
+.fu-chip:hover,.fu-chip:focus-visible{border-color:var(--flag-blue);background:rgba(0,86,214,.22);box-shadow:0 0 14px rgba(0,86,214,.28);outline:none}
+
+/* ---- directory answer ("list ministries / government structure") ---- */
+.ans-dir .fu-chips{margin-bottom:.5rem}
+.dir-grp{margin-bottom:.35rem}
+.dir-sec{display:block;font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;color:var(--mist);margin:.55rem 0 .35rem;font-family:var(--font-display);font-weight:700}
+.dir-note{margin:.7rem 0 0;font-size:.78rem;color:var(--mist);line-height:1.5}
+
+/* ---- 'content in English' tag (shown in Nepali mode) ---- */
+.ans-en{margin-left:.5rem;font-size:.6rem;letter-spacing:.08em;font-weight:700;font-family:var(--font-display);color:var(--gold);border:1px solid rgba(242,193,78,.45);border-radius:999px;padding:.05rem .4rem;vertical-align:middle}
+
+/* ---- AI-assessment disclosure (sensitive topics) ---- */
+.ai-disc{display:flex;gap:.6rem;align-items:flex-start;margin:.3rem 0 1rem;padding:.8rem 1rem;border:1px solid rgba(242,193,78,.5);border-radius:12px;background:rgba(242,193,78,.1)}
+.aid-ic{color:var(--gold);font-size:1.15rem;line-height:1.35;flex:0 0 auto}
+.aid-tx{font-size:.85rem;line-height:1.55;color:var(--snow)}
+.aid-tx strong{color:var(--gold)}
+.ans-clarify{background:rgba(220,20,60,.12);border-color:rgba(220,20,60,.38)}
+
+/* ---- medical-intent health-services panel (citizen safety) ---- */
+.med-panel{margin:1.2rem 0 .4rem;padding:1.1rem;border:1px solid rgba(220,20,60,.4);border-radius:14px;background:linear-gradient(160deg,rgba(220,20,60,.1),rgba(3,6,15,.5))}
+.med-head{display:flex;align-items:center;gap:.55rem;font-family:var(--font-display);font-weight:700;font-size:1.02rem;color:var(--snow);margin-bottom:.8rem}
+.med-ic{font-size:1.2rem}
+.med-emerg{display:flex;align-items:center;justify-content:space-between;gap:1rem;text-decoration:none;
+  background:linear-gradient(135deg,var(--crimson),#a30f2c);color:#fff;border-radius:11px;padding:.75rem 1rem;font-weight:700;margin-bottom:.9rem;box-shadow:0 6px 22px rgba(220,20,60,.35)}
+.med-emerg .me-num{font-family:var(--font-display);font-size:1.15rem;white-space:nowrap}
+.med-emerg:hover,.med-emerg:focus-visible{filter:brightness(1.08);outline:none}
+.med-flags{margin-bottom:.8rem}
+.mf-q{display:block;font-size:.84rem;color:var(--mist);margin-bottom:.5rem}
+.mf-chips{display:flex;flex-wrap:wrap;gap:.45rem}
+.med-flag{cursor:pointer;color:var(--snow);border:1px solid rgba(242,193,78,.45);border-radius:999px;padding:.38rem .8rem;font-family:var(--font-body);font-size:.82rem;background:rgba(242,193,78,.08);transition:all .15s}
+.med-flag:hover,.med-flag:focus-visible{border-color:var(--crimson);outline:none}
+.med-flag.on{background:var(--crimson);border-color:var(--crimson);color:#fff}
+.med-redbanner{margin-top:.7rem;padding:.7rem .9rem;border-radius:10px;background:var(--crimson);color:#fff;font-weight:700;font-size:.9rem;line-height:1.45}
+.med-sev{margin-bottom:.9rem;padding:.7rem .9rem;border-radius:10px;border:1px solid var(--line);background:rgba(7,18,38,.6);display:flex;flex-direction:column;gap:.25rem;font-size:.85rem}
+.med-sev.sev-high{border-color:rgba(220,20,60,.6)}
+.med-sev.sev-med{border-color:rgba(242,193,78,.5)}
+.sev-tag{font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);font-family:var(--font-display);font-weight:700}
+.sev-lvl{font-weight:700;color:var(--snow)}
+.sev-why{color:var(--mist)}
+.sev-foot{color:var(--mist);font-size:.78rem;margin-top:.15rem}
+.med-actions{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:.6rem}
+.med-act{position:relative;display:inline-flex;align-items:center;gap:.35rem;cursor:pointer;text-decoration:none;color:var(--snow);border:1px solid var(--line);border-radius:10px;padding:.5rem .85rem;font-family:var(--font-body);font-size:.85rem;background:rgba(11,29,61,.5);transition:all .15s}
+.med-act:hover,.med-act:focus-visible{border-color:var(--flag-blue);background:rgba(0,56,147,.35);outline:none}
+.med-act.act-emerg{border-color:rgba(220,20,60,.5);background:rgba(220,20,60,.16);font-weight:700}
+.med-act.soon{opacity:.85}
+.soon-tag{margin-left:.3rem;font-size:.6rem;letter-spacing:.06em;text-transform:uppercase;color:var(--gold);border:1px solid rgba(242,193,78,.4);border-radius:999px;padding:.02rem .4rem}
+.med-soonmsg{margin:.2rem 0 .7rem;padding:.6rem .8rem;border-radius:9px;background:rgba(0,56,147,.2);color:var(--snow);font-size:.84rem}
+.med-hosp{margin:.3rem 0;border:1px solid var(--line);border-radius:10px;background:rgba(3,6,15,.4);overflow:hidden}
+.med-hosp summary{cursor:pointer;padding:.6rem .9rem;font-weight:600;color:var(--snow);font-size:.88rem}
+.med-hosp ul{list-style:none;margin:0;padding:.2rem .9rem .7rem}
+.med-hosp li{display:flex;justify-content:space-between;gap:1rem;padding:.4rem 0;border-bottom:1px solid rgba(143,166,201,.1);font-size:.85rem}
+.med-hosp li:last-child{border-bottom:0}
+.med-hosp .hn{color:var(--snow)}
+.med-hosp .hc{color:var(--mist);font-size:.8rem;white-space:nowrap}
+.med-disc{margin:.7rem 0 0;color:var(--mist);font-size:.76rem;line-height:1.5}
+@media (max-width:600px){.med-hosp li{flex-direction:column;gap:.1rem}.med-emerg{flex-direction:column;align-items:flex-start;gap:.3rem}}
+
+/* ---- interactive government org-map (theme-aware glass + sector colours) ---- */
+.sec-lead{color:var(--mist);max-width:62ch;margin:.5rem 0 1.8rem;font-size:.95rem;line-height:1.55}
+.govmap-tree{display:flex;flex-direction:column;gap:1.6rem;--sec:var(--flag-blue);--secbg:rgba(0,56,147,.12)}
+
+/* apex (OPMCM) with a connector dropping to the sectors */
+.om-apex{display:flex;justify-content:center;position:relative;padding-bottom:1.5rem}
+.om-apex::after{content:"";position:absolute;left:50%;bottom:0;width:2px;height:1.5rem;transform:translateX(-50%);background:linear-gradient(var(--gold),transparent)}
+.om-node.om-apexbtn{max-width:560px;border-left-color:var(--gold);
+  background:linear-gradient(135deg,rgba(220,20,60,.12),rgba(0,56,147,.12)),var(--glass);box-shadow:0 12px 32px rgba(0,56,147,.16)}
+.om-apexbtn .om-ic{background:rgba(242,193,78,.2)} .om-apexbtn .om-ab{color:#c08a14}
+
+/* node card — adapts to day/night via --glass + --snow */
+.om-node{display:flex;align-items:center;gap:.7rem;text-align:left;cursor:pointer;width:100%;
+  border:1px solid var(--line);border-left:4px solid var(--sec);border-radius:12px;color:var(--snow);
+  background:var(--glass);backdrop-filter:blur(10px);padding:.65rem .8rem;box-shadow:0 6px 18px rgba(20,55,110,.08);
+  transition:border-color .2s, box-shadow .2s, transform .2s}
+.om-node:hover,.om-node:focus-visible{transform:translateY(-2px);border-color:var(--sec);box-shadow:0 12px 26px var(--secbg);outline:none}
+.om-ic{flex:0 0 auto;width:34px;height:34px;display:flex;align-items:center;justify-content:center;border-radius:9px;background:var(--secbg)}
+.om-ic .svi{width:20px;height:20px}
+.om-ic.om-ic-photo{padding:0;overflow:hidden;border-radius:50%;box-shadow:0 0 0 1px var(--sec) inset}
+.om-photo{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:50% 18%;display:block}
+.dr-lead{display:flex;align-items:center;gap:.75rem;margin:.7rem 0 .2rem}
+.dr-lead-img{width:62px;height:62px;flex:0 0 auto;border-radius:50%;object-fit:cover;object-position:50% 18%;border:2px solid var(--gold)}
+.dr-lead-tx{display:flex;flex-direction:column;gap:.12rem;min-width:0}
+.dr-lead-role{font-size:.66rem;letter-spacing:.07em;text-transform:uppercase;font-family:var(--font-display);font-weight:700;color:var(--mist)}
+.dr-lead-name{font-size:1.02rem;font-weight:600;color:var(--snow)}
+.dr-officials{margin:.5rem 0 1.1rem}
+.dr-offs{list-style:none;margin:.4rem 0 0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.dr-off{display:flex;justify-content:space-between;align-items:baseline;gap:.7rem;font-size:.9rem;border-top:1px solid var(--line);padding-top:.35rem}
+.dr-off-role{color:var(--mist);flex:0 0 auto}
+.dr-off-name{color:var(--snow);font-weight:600;text-align:right}
+.dr-offlink{display:inline-block;margin-top:.5rem;font-size:.82rem;color:var(--crimson);text-decoration:none}
+.dr-offlink:hover{text-decoration:underline}
+.om-tx{display:flex;flex-direction:column;gap:.12rem;min-width:0}
+.om-ab{font-family:var(--font-display);font-weight:700;letter-spacing:.04em;color:var(--sec);font-size:.84rem}
+.om-nm{font-size:.85rem;color:var(--snow);opacity:.96;line-height:1.3}
+
+/* sectors + per-sector accent (solid --sec + translucent --secbg) */
+.om-secs{display:flex;flex-direction:column;gap:1.5rem}
+.om-sec[data-sec="governance"]{--sec:#2f6fed;--secbg:rgba(47,111,237,.14)}
+.om-sec[data-sec="security"]{--sec:#dc143c;--secbg:rgba(220,20,60,.13)}
+.om-sec[data-sec="economy"]{--sec:#0e9e6e;--secbg:rgba(14,158,110,.14)}
+.om-sec[data-sec="social"]{--sec:#8b5cf6;--secbg:rgba(139,92,246,.15)}
+.om-sec[data-sec="infra"]{--sec:#e0801f;--secbg:rgba(224,128,31,.14)}
+.om-sec[data-sec="bodies"]{--sec:#5b6b8c;--secbg:rgba(91,107,140,.16)}
+.om-sec-h{font-family:var(--font-display);font-weight:700;letter-spacing:.04em;font-size:1rem;color:var(--snow);
+  display:flex;align-items:center;gap:.6rem;margin:0 0 .9rem;padding-bottom:.5rem;border-bottom:2px solid var(--secbg)}
+.om-sec-h::before{content:"";width:11px;height:11px;border-radius:50%;background:var(--sec);box-shadow:0 0 9px var(--secbg)}
+.om-count{margin-left:auto;font-size:.7rem;color:var(--mist);border:1px solid var(--line);border-radius:999px;padding:.05rem .55rem}
+.om-units{display:grid;grid-template-columns:repeat(auto-fill,minmax(248px,1fr));gap:.7rem}
+.om-unit{display:flex;flex-direction:column}
+.om-row{display:flex;align-items:stretch;gap:0}
+.om-row .om-node{flex:1}
+.om-row.has-exp .om-node{border-radius:12px 0 0 12px}
+
+/* chevron toggle — attached flush to the card, sector-tinted */
+.om-exp{flex:0 0 auto;width:34px;border:1px solid var(--line);border-left:0;border-radius:0 12px 12px 0;
+  background:var(--secbg);color:var(--sec);cursor:pointer;font-size:.75rem;transition:background .2s,color .2s}
+.om-exp:hover,.om-exp:focus-visible{background:var(--sec);color:#fff;outline:none}
+.om-exp span{display:inline-block;transition:transform .2s}
+.om-exp.open span{transform:rotate(180deg)}
+
+/* services under a ministry */
+.om-svc{list-style:none;margin:.5rem 0 0 .5rem;padding:.2rem 0 .2rem .85rem;display:flex;flex-direction:column;gap:.15rem;border-left:2px solid var(--secbg)}
+.om-svclink{display:block;text-decoration:none;color:var(--mist);font-size:.82rem;padding:.34rem .5rem;border-radius:8px;transition:all .15s}
+.om-svclink:hover,.om-svclink:focus-visible{color:var(--snow);background:var(--secbg);outline:none}
+
+/* ---- slide-in preview drawer ---- */
+.drawer-ov{position:fixed;inset:0;z-index:80;background:rgba(2,5,12,.62);backdrop-filter:blur(2px)}
+.drawer{position:fixed;top:0;right:0;z-index:81;height:100%;width:min(420px,92vw);
+  background:linear-gradient(180deg,rgba(7,18,38,.98),rgba(3,6,15,.99));border-left:1px solid var(--line);
+  box-shadow:-24px 0 70px rgba(0,0,0,.6);padding:1.4rem 1.4rem 2rem;overflow-y:auto;
+  transform:translateX(102%);transition:transform .28s ease;visibility:hidden}
+.drawer.open{transform:translateX(0);visibility:visible}
+@media (prefers-reduced-motion:reduce){.drawer{transition:none}}
+.drawer-x{position:absolute;top:.7rem;right:.8rem;width:34px;height:34px;border-radius:9px;border:1px solid var(--line);
+  background:rgba(3,6,15,.5);color:var(--snow);font-size:1.3rem;line-height:1;cursor:pointer}
+.drawer-x:hover,.drawer-x:focus-visible{border-color:var(--crimson);outline:none}
+.dr-top{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;margin:.2rem 2rem 0 0}
+.dr-badge{font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;font-family:var(--font-display);font-weight:700;
+  color:var(--crimson-glow);border:1px solid rgba(220,20,60,.4);border-radius:999px;padding:.12rem .55rem}
+.dr-ab{font-family:var(--font-display);font-weight:700;color:var(--gold);letter-spacing:.05em;font-size:.8rem}
+.dr-title{font-family:var(--font-display);font-weight:700;font-size:1.28rem;line-height:1.25;margin:.8rem 0 .2rem;color:var(--snow)}
+.dr-sec{color:var(--mist);font-size:.8rem;margin:.1rem 0 .8rem}
+.dr-desc{color:var(--snow);opacity:.9;font-size:.92rem;line-height:1.55;margin:0 0 1.1rem}
+.dr-official{display:inline-block;text-decoration:none;background:linear-gradient(135deg,var(--crimson),var(--flag-blue));
+  color:#fff;border-radius:10px;padding:.55rem 1rem;font-size:.88rem;font-weight:600}
+.dr-official:hover,.dr-official:focus-visible{box-shadow:0 0 20px rgba(0,86,214,.45);outline:none}
+.dr-official .dr-host{opacity:.8;font-size:.78rem;font-weight:400}
+.dr-meta{color:var(--gold);font-size:.78rem;letter-spacing:.02em;margin:.1rem 0 .8rem}
+/* ---- CLLM news / RSS aggregator cards (the .answer panel is always light) ---- */
+.answer .ga-news{display:flex;flex-direction:column;gap:.5rem;margin:.2rem 0 .3rem}
+.answer .news-card{display:flex;gap:.7rem;align-items:flex-start;text-decoration:none;cursor:pointer;
+  padding:.7rem .8rem;border-radius:12px;border:1px solid rgba(20,55,110,.12);background:rgba(255,255,255,.82);
+  transition:border-color .15s,transform .15s,box-shadow .15s}
+.answer .news-card:hover,.answer .news-card:focus-visible{border-color:rgba(220,20,60,.45);transform:translateY(-1px);
+  box-shadow:0 6px 20px rgba(40,90,170,.18);outline:none}
+.answer .news-card .nc-body{flex:1;min-width:0;display:flex;flex-direction:column;gap:.22rem}
+.answer .news-card .nc-title{font-weight:600;font-size:.95rem;line-height:1.4;color:#0b1d3d}
+.answer .news-card .nc-snip{font-size:.85rem;line-height:1.45;color:#3a4a63;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.answer .news-card .nc-meta{font-size:.74rem;color:#9d0f2c;letter-spacing:.02em}
+.answer .news-card .nc-go{flex:0 0 auto;color:#8298bb;font-size:1.3rem;line-height:1;align-self:center;transition:color .15s,transform .15s}
+.answer .news-card:hover .nc-go{color:var(--crimson);transform:translateX(2px)}
+.answer .news-card[style*="none"]{display:none!important}
+/* source filter chips above the news cards */
+.answer .news-srcs{display:flex;flex-wrap:wrap;gap:.4rem;margin:.1rem 0 .5rem}
+.answer .news-src{cursor:pointer;border:1px solid rgba(20,55,110,.18);background:rgba(255,255,255,.6);color:#3a4a63;
+  border-radius:999px;padding:.25rem .7rem;font:inherit;font-size:.76rem;transition:all .15s}
+.answer .news-src:hover,.answer .news-src:focus-visible{border-color:var(--crimson);outline:none}
+.answer .news-src.on{background:linear-gradient(135deg,var(--crimson),#9d0f2c);color:#fff;border-color:transparent}
+/* emblem is now a home/reset link */
+.emblem-wrap{cursor:pointer;text-decoration:none;border-radius:50%}
+a.emblem-wrap:focus-visible{outline:2px solid var(--gold);outline-offset:6px}
+/* empty-state suggestions: recent + trending sections */
+.suggest .sg-sec{display:flex;align-items:center;justify-content:space-between;padding:.55rem .95rem .25rem;
+  font-family:var(--font-display);font-weight:700;letter-spacing:.12em;font-size:.66rem;text-transform:uppercase;color:var(--mist)}
+.suggest .sg-clear{background:none;border:0;color:var(--crimson-glow);font:inherit;font-size:.7rem;letter-spacing:.04em;cursor:pointer;text-transform:none}
+.suggest .sg-q{display:flex;gap:.7rem;align-items:center;padding:.55rem 1.1rem;text-decoration:none;color:var(--snow);border-bottom:1px solid rgba(143,166,201,.1)}
+.suggest .sg-q .st{font-size:.92rem}
+.suggest .sg-q:hover,.suggest .sg-q.active{background:rgba(0,56,147,.35)}
+.dr-h3{font-family:var(--font-display);font-weight:700;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--mist);margin:1.5rem 0 .55rem}
+.dr-svcs{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:.3rem}
+.dr-svcs a{display:block;text-decoration:none;color:var(--snow);font-size:.9rem;padding:.55rem .7rem;border-radius:9px;
+  border:1px solid var(--line);background:rgba(11,29,61,.45)}
+.dr-svcs a:hover,.dr-svcs a:focus-visible{border-color:var(--flag-blue);background:rgba(0,56,147,.3);outline:none}
+
+/* ---- CLLM result -> rich detail drawer (avatar/photo + detail) ---- */
+.ans-result{cursor:pointer}
+.rsi{flex:0 0 auto;width:38px;height:38px;border-radius:50%;overflow:hidden;display:inline-flex}
+.rsi img{width:100%;height:100%;object-fit:cover}
+.dr-person{display:flex;align-items:center;gap:.8rem;margin:.7rem 0 .3rem}
+.dr-avatar{flex:0 0 auto;width:56px;height:56px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+  font-family:var(--font-display);font-weight:700;font-size:1.5rem;color:#fff;background:linear-gradient(135deg,var(--crimson),var(--flag-blue))}
+.dr-photo{flex:0 0 auto;width:60px;height:60px;border-radius:50%;object-fit:cover;border:2px solid var(--line)}
+.dr-pt{margin:0;font-size:1.2rem}
+.dr-detail{color:var(--snow);font-size:.92rem;line-height:1.6;white-space:pre-wrap;word-break:break-word}
+.dr-detail a{color:var(--flag-blue);text-decoration:underline;text-underline-offset:2px}
+.dr-detail strong{color:var(--snow);font-weight:700}
+.dr-srcnote{margin:1.2rem 0 0;font-size:.74rem;color:var(--mist);line-height:1.5}
+
+body.drawer-open{overflow:hidden}
+@media (max-width:600px){.om-units{grid-template-columns:1fr}}
+
+/* ---- daylight surface overrides: drawer + health panel (no dark) — keep last so they win ---- */
+.drawer{background:linear-gradient(180deg,rgba(255,255,255,.98),#eef5fe);box-shadow:-24px 0 70px rgba(40,90,170,.26)}
+.drawer-x{background:rgba(255,255,255,.85)}
+.dr-ab{color:#b07d10}
+.dr-desc{opacity:1}
+.dr-svcs a{background:rgba(255,255,255,.82);border-color:rgba(20,55,110,.14)}
+.dr-svcs a:hover,.dr-svcs a:focus-visible{background:rgba(0,86,214,.1)}
+.med-panel{background:linear-gradient(160deg,rgba(220,20,60,.07),rgba(255,255,255,.92));border-color:rgba(220,20,60,.3)}
+.med-sev{background:rgba(255,255,255,.84)} .sev-tag{color:#b07d10}
+.med-act{background:rgba(255,255,255,.8);border-color:rgba(20,55,110,.14)}
+.med-act:hover,.med-act:focus-visible{background:rgba(0,86,214,.1)}
+.med-soonmsg{background:rgba(0,86,214,.1)}
+.med-hosp{background:rgba(255,255,255,.6)}
+.med-flag{background:rgba(242,193,78,.14)}
+</style>
+</head>
+<body>
+<a class="skip" href="#main" data-ne="मुख्य सामग्रीमा जानुहोस्" data-en="Skip to main content">मुख्य सामग्रीमा जानुहोस्</a>
+
+<!-- Custom service icon set (in-house, no third-party). Crimson→flag-blue gradient stroke. -->
+<svg class="icon-defs" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="g-brand" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#DC143C"/><stop offset="1" stop-color="#1e63d8"/>
+  </linearGradient>
+  <symbol id="i-passport" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3" width="14" height="18" rx="2.5"/><circle cx="12" cy="10.5" r="3"/><path d="M12 7.5v6M9 10.5h6M9 17h6"/></symbol>
+  <symbol id="i-id" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="2.5"/><circle cx="8" cy="11" r="2.2"/><path d="M5 15.4c.5-1.4 1.7-2.1 3-2.1s2.5.7 3 2.1"/><path d="M14 10h4.5M14 13h4.5"/></symbol>
+  <symbol id="i-tax" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 21V4.5A1.5 1.5 0 0 1 7.5 3h7L18 6.5V21l-2-1.3-2 1.3-2-1.3-2 1.3z"/><path d="M14 3v4h4"/><path d="M9.5 11h5M9.5 14h3"/></symbol>
+  <symbol id="i-land" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4 3.5 6.2v13.8L9 18l6 2 5.5-2.2V4L15 6 9 4z"/><path d="M9 4v14M15 6v14"/></symbol>
+  <symbol id="i-visa" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7.5"/><path d="M3.5 11h15"/><path d="M11 3.5c2 2.4 2 12.6 0 15M11 3.5c-2 2.4-2 12.6 0 15"/><path d="M15.5 18.5l2 2 3.8-3.8"/></symbol>
+  <symbol id="i-license" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11l1.6-4.2A2 2 0 0 1 8.5 5.5h7A2 2 0 0 1 17.4 6.8L19 11"/><rect x="3.5" y="11" width="17" height="5.5" rx="1.5"/><circle cx="7.5" cy="16.5" r="1.5"/><circle cx="16.5" cy="16.5" r="1.5"/></symbol>
+  <symbol id="i-company" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M4 21V5.2L12 3v18"/><path d="M12 21V9l6 1.8V21"/><path d="M3 21h18"/><path d="M7 8v.01M7 11.5v.01M7 15v.01M15 13v.01M15 16v.01"/></symbol>
+  <symbol id="i-app" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3M9.5 5.5h5"/></symbol>
+  <symbol id="i-loksewa" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4 2.5 8.5 12 13l9.5-4.5L12 4z"/><path d="M6.5 10.5V15c0 1.2 2.7 2.6 5.5 2.6s5.5-1.4 5.5-2.6v-4.5"/><path d="M21.5 8.5v4.5"/></symbol>
+  <symbol id="i-health" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20s-7-4.5-7-9.2A4.3 4.3 0 0 1 12 7a4.3 4.3 0 0 1 7 3.8C19 15.5 12 20 12 20z"/><path d="M7.5 11.5h2L11 9.5l2 4 1.2-2h2.3"/></symbol>
+  <symbol id="i-add" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5.5v13M5.5 12h13"/></symbol>
+  <symbol id="i-ai" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5l1.7 4.3 4.3 1.7-4.3 1.7L12 15.5l-1.7-4.3L6 9.5l4.3-1.7z"/><path d="M18 14.5l.8 2 2 .8-2 .8-.8 2-.8-2-2-.8 2-.8z"/></symbol>
+  <symbol id="i-dome" viewBox="0 0 24 24" fill="none" stroke="url(#g-brand)" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2.5c2 1.4 2 4 0 5.4-2-1.4-2-4 0-5.4z"/><path d="M6 13.5a6 6 0 0 1 12 0"/><path d="M4 13.5h16"/><path d="M5.5 13.5V20M9 13.5V20M12 13.5V20M15 13.5V20M18.5 13.5V20"/><path d="M3.5 20h17"/></symbol>
+  <symbol id="daisy" viewBox="0 0 100 100">
+    <g fill="#ffffff">
+      <ellipse cx="50" cy="27" rx="8" ry="20"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(36 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(72 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(108 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(144 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(180 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(216 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(252 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(288 50 50)"/>
+      <ellipse cx="50" cy="27" rx="8" ry="20" transform="rotate(324 50 50)"/>
+    </g>
+    <circle cx="50" cy="50" r="11" fill="#f2c14e"/>
+    <circle cx="50" cy="50" r="11" fill="none" stroke="#e2a72e" stroke-width="1.5"/>
+  </symbol>
+</defs></svg>
+<div class="sky" id="sky" aria-hidden="true"></div>
+<div class="aurora" aria-hidden="true"></div>
+<div class="stars" id="stars" aria-hidden="true"></div>
+<div class="celest" id="celest" aria-hidden="true">
+  <div class="sun" id="sun"></div>
+  <div class="moon" id="moon"><span class="moon-dark" id="moonDark"></span></div>
+</div>
+<div class="cel-temp" id="celTemp" aria-hidden="true"></div>
+<div class="wx" id="wx" aria-hidden="true">
+  <div class="clouds" id="clouds"></div>
+  <div class="rain" id="rain"></div>
+  <div class="fog"></div>
+</div>
+<div class="range" aria-hidden="true">
+  <svg viewBox="0 0 1440 340" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <linearGradient id="himal" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#ffffff"/>
+        <stop offset=".18" stop-color="#f4f9ff"/>
+        <stop offset=".3" stop-color="#cfdef3"/>
+        <stop offset=".62" stop-color="#a2bfe2"/>
+        <stop offset="1" stop-color="#7b9ecb"/>
+      </linearGradient>
+      <linearGradient id="himalMid" x1="0" y1="0" x2="0" y2="1">
+        <stop offset="0" stop-color="#eaf2fd"/>
+        <stop offset=".4" stop-color="#c4d8f0"/>
+        <stop offset="1" stop-color="#9cbbe2"/>
+      </linearGradient>
+    </defs>
+    <!-- far hazy range -->
+    <path d="M0,340 L0,262 C150,244 320,266 470,252 C660,232 820,266 1000,248 C1180,232 1320,262 1440,246 L1440,340 Z"
+          fill="#cadcf3" opacity=".5"/>
+    <!-- mid range -->
+    <path d="M0,340 L0,244 L120,206 L210,166 L300,214 L405,250 L500,150 L590,224 L700,180 L820,236 L940,176 L1060,232 L1180,182 L1300,236 L1400,196 L1440,224 L1440,340 Z"
+          fill="url(#himalMid)" opacity=".82"/>
+    <!-- near dramatic snow peaks -->
+    <path d="M0,340 L0,252 L110,196 L205,108 L262,150 L330,205 L430,232 L520,150 L575,96 L640,150 L720,214 L800,150 L862,62 L930,138 L1010,205 L1095,150 L1158,84 L1230,156 L1300,210 L1380,168 L1440,206 L1440,340 Z"
+          fill="url(#himal)"/>
+  </svg>
+</div>
+<div class="bloom" aria-hidden="true">
+  <svg viewBox="0 0 1440 320" preserveAspectRatio="xMidYMax slice" xmlns="http://www.w3.org/2000/svg">
+    <use href="#daisy" x="-44" y="168" width="168" height="168"/>
+  </svg>
+</div>
+
+<div class="clock" id="clock" role="group" aria-label="Current time in Kathmandu, Nepal">
+  <span class="ck-loc" data-ne="काठमाडौँ" data-en="Kathmandu">काठमाडौँ</span>
+  <span class="ck-body"><span class="ck-time">—</span><span class="ck-date"></span></span>
+</div>
+<div class="util">
+  <span class="pill beta" title="Beta release">BETA</span>
+  <button class="pill" id="lang" type="button" aria-label="Switch language / भाषा परिवर्तन">EN | ने</button>
+  <span class="pill secure" title="Official .gov.np, hosted in Nepal">🔒 .gov.np</span>
+  <a class="pill signin guest-only" id="signin" href="/auth/login?next=/" data-ne="साइन इन" data-en="Sign in">साइन इन</a>
+  <div class="acct auth-only" id="acct">
+    <button class="pill acct-btn" id="acctBtn" type="button" aria-haspopup="true" aria-expanded="false">
+      <span class="avatar" id="avatar" aria-hidden="true">🙂</span><span id="acctName">…</span>
+    </button>
+    <div class="acct-menu" id="acctMenu" role="menu" hidden>
+      <a role="menuitem" href="/search?q=my%20services" data-ne="मेरा सेवाहरू" data-en="My services">मेरा सेवाहरू</a>
+      <form method="post" action="/auth/logout"><button type="submit" role="menuitem" data-ne="साइन आउट" data-en="Sign out">साइन आउट</button></form>
+    </div>
+  </div>
+</div>
+
+<main id="main">
+  <div class="hero">
+    <a href="/" class="emblem-wrap" id="homeLink" aria-label="गृहपृष्ठ · नयाँ खोज — Home, start a new search"><img class="emblem" src="/assets/emblem.png" width="96" height="96" alt="Emblem of Nepal / नेपालको निशान छाप" decoding="async"></a>
+    <p class="crest-line" data-ne="आधिकारिक सरकारी पोर्टल" data-en="Official Government Portal">आधिकारिक सरकारी पोर्टल</p>
+    <h1 data-ne="नेपाल सरकार" data-en="Government of Nepal">नेपाल सरकार</h1>
+    <p class="h-sub" data-ne="सम्पूर्ण नेपाल, एउटै पोर्टल।" data-en="Everything Nepal. One Portal.">सम्पूर्ण नेपाल, एउटै पोर्टल।</p>
+    <p class="greeting auth-only" id="greeting" aria-live="polite"></p>
+
+    <div class="beta-banner" role="status">
+      <span class="tag">BETA</span>
+      <span data-ne="सेवाहरू चाँडै सक्रिय हुँदैछन् — यो पोर्टल परीक्षण चरणमा छ।" data-en="Services are getting activated soon — this portal is in its testing phase.">सेवाहरू चाँडै सक्रिय हुँदैछन् — यो पोर्टल परीक्षण चरणमा छ।</span>
+    </div>
+
+    <div class="search-shell">
+      <form class="search" role="search" action="/search" method="get" aria-label="Search all government services" autocomplete="off">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#8fa6c9" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+        <input id="q" type="search" name="q" inputmode="search" maxlength="200" role="combobox" aria-expanded="false" aria-autocomplete="list" aria-controls="suggest"
+               data-ph-ne="जे पनि सोध्नुहोस् — हाम्रो बुद्धिमत्ताले सही सेवा खोजी तपाईंलाई पुर्‍याउँछ…" data-ph-en="Ask anything — our intelligence finds the right answer and takes you there…"
+               placeholder="जे पनि सोध्नुहोस् — हाम्रो बुद्धिमत्ताले सही सेवा खोजी तपाईंलाई पुर्‍याउँछ…" aria-label="Ask anything — our intelligence finds the right service and takes you there">
+        <button type="submit" data-ne="खोज्नुहोस्" data-en="Search">खोज्नुहोस्</button>
+      </form>
+      <div class="suggest" id="suggest" role="listbox" aria-label="Suggestions"></div>
+      <span class="ai-tag"><span class="ai-dot" aria-hidden="true"></span> <span data-ne="नेपाली वा अंग्रेजीमा सोध्नुहोस् · नेपाल CLLM द्वारा सञ्चालित" data-en="Ask in Nepali or English · powered by Nepal CLLM">नेपाली वा अंग्रेजीमा सोध्नुहोस् · नेपाल CLLM द्वारा सञ्चालित</span></span>
+      <div class="chips" aria-label="Popular searches">
+        <a href="/search?q=e-passport"><svg class="svi" aria-hidden="true"><use href="#i-passport"></use></svg><span data-ne="राहदानी" data-en="e-Passport">राहदानी</span></a>
+        <a href="/search?q=national%20id"><svg class="svi" aria-hidden="true"><use href="#i-id"></use></svg><span data-ne="राष्ट्रिय परिचयपत्र" data-en="National ID">राष्ट्रिय परिचयपत्र</span></a>
+        <a href="/search?q=pan%20tax"><svg class="svi" aria-hidden="true"><use href="#i-tax"></use></svg><span data-ne="प्यान / कर" data-en="PAN / Tax">प्यान / कर</span></a>
+        <a href="/search?q=land%20records"><svg class="svi" aria-hidden="true"><use href="#i-land"></use></svg><span data-ne="जग्गा रेकर्ड" data-en="Land Records">जग्गा रेकर्ड</span></a>
+        <a href="/search?q=visa"><svg class="svi" aria-hidden="true"><use href="#i-visa"></use></svg><span data-ne="भिसा" data-en="Visa">भिसा</span></a>
+        <a href="/search?q=lok%20sewa"><svg class="svi" aria-hidden="true"><use href="#i-loksewa"></use></svg><span data-ne="लोक सेवा" data-en="Lok Sewa">लोक सेवा</span></a>
+      </div>
+    </div>
+
+    <section class="answer" id="answer" aria-live="polite" hidden></section>
+
+    <div class="trust" role="group" aria-label="Scale of government / सरकारको दायरा">
+      <span class="t"><b data-ne="७" data-en="7">७</b><span data-ne="प्रदेश" data-en="Provinces">प्रदेश</span></span>
+      <span class="t"><b data-ne="७७" data-en="77">७७</b><span data-ne="जिल्ला" data-en="Districts">जिल्ला</span></span>
+      <span class="t"><b data-ne="७५३" data-en="753">७५३</b><span data-ne="स्थानीय तह" data-en="Local Governments">स्थानीय तह</span></span>
+      <span class="t"><b data-ne="२४/७" data-en="24/7">२४/७</b><span data-ne="हेलो सरकार · ११११" data-en="Hello Sarkar · 1111">हेलो सरकार · ११११</span></span>
+    </div>
+
+    <div class="pinned auth-only" id="pinned" role="group" aria-label="Your services / तपाईंका सेवाहरू">
+      <a class="tile" href="/search?q=e-passport"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-passport"></use></svg></span><span data-ne="राहदानी" data-en="Passport">राहदानी</span></a>
+      <a class="tile" href="/search?q=national%20id"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-id"></use></svg></span><span data-ne="परिचयपत्र" data-en="National ID">परिचयपत्र</span></a>
+      <a class="tile" href="/search?q=pan%20tax"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-tax"></use></svg></span><span data-ne="कर / प्यान" data-en="Tax / PAN">कर / प्यान</span></a>
+      <a class="tile" href="/search?q=land%20records"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-land"></use></svg></span><span data-ne="जग्गा" data-en="Land">जग्गा</span></a>
+      <a class="tile" href="/search?q=driving%20license"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-license"></use></svg></span><span data-ne="लाइसेन्स" data-en="Licence">लाइसेन्स</span></a>
+      <a class="tile" href="/search?q=lok%20sewa"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-loksewa"></use></svg></span><span data-ne="लोक सेवा" data-en="Lok Sewa">लोक सेवा</span></a>
+      <a class="tile add" href="/search?q=services"><span class="ti"><svg class="svi" aria-hidden="true"><use href="#i-add"></use></svg></span><span data-ne="थप्नुहोस्" data-en="Add">थप्नुहोस्</span></a>
+    </div>
+
+    <div class="for-you auth-only" id="foryou" role="group" aria-label="Suggestions for you">
+      <a class="fcard" href="/search?q=national%20id%20status"><span class="ftag">💡 <span data-ne="सुझाव" data-en="Tip">सुझाव</span></span><strong data-ne="मेरो राष्ट्रिय परिचयपत्रको स्थिति हेर्नुहोस्।" data-en="Check the status of my National ID.">मेरो राष्ट्रिय परिचयपत्रको स्थिति हेर्नुहोस्।</strong><span class="fgo" data-ne="हेर्नुहोस् →" data-en="Explore →">हेर्नुहोस् →</span></a>
+      <a class="fcard" href="/search?q=file%20income%20tax"><span class="ftag">💡 <span data-ne="सुझाव" data-en="Tip">सुझाव</span></span><strong data-ne="यस वर्षको आयकर विवरण कसरी बुझाउने?" data-en="How do I file this year's income-tax return?">यस वर्षको आयकर विवरण कसरी बुझाउने?</strong><span class="fgo" data-ne="हेर्नुहोस् →" data-en="Explore →">हेर्नुहोस् →</span></a>
+      <a class="fcard" href="/search?q=passport%20appointment"><span class="ftag">💡 <span data-ne="सुझाव" data-en="Tip">सुझाव</span></span><strong data-ne="राहदानीका लागि नजिकको अपोइन्टमेन्ट खोज्नुहोस्।" data-en="Find the nearest passport appointment slot.">राहदानीका लागि नजिकको अपोइन्टमेन्ट खोज्नुहोस्।</strong><span class="fgo" data-ne="हेर्नुहोस् →" data-en="Explore →">हेर्नुहोस् →</span></a>
+    </div>
+
+    <div class="ticker" id="notices" aria-label="Public notices">
+      <b data-ne="सूचना" data-en="NOTICE">सूचना</b>
+      <span data-ne="कर्मचारीहरूको पाक्षिक तलब प्रणाली २० वैशाख २०८३ देखि लागू · राष्ट्रिय परिचयपत्र दर्ता सबै ७७ जिल्लामा खुला · IRD पोर्टलबाट अनलाइन कर विवरण बुझाउनुहोस्" data-en="Fortnightly salary for civil servants in effect from 20 April 2026 · National ID enrollment open in all 77 districts · File income-tax returns online via the IRD portal">कर्मचारीहरूको पाक्षिक तलब प्रणाली २० वैशाख २०८३ देखि लागू · राष्ट्रिय परिचयपत्र दर्ता सबै ७७ जिल्लामा खुला · IRD पोर्टलबाट अनलाइन कर विवरण बुझाउनुहोस्</span>
+    </div>
+  </div>
+
+  <section id="services" aria-labelledby="svc-h">
+    <p class="sec-tag" data-ne="नागरिक सेवा" data-en="Citizen Services">नागरिक सेवा</p>
+    <h2 id="svc-h" data-ne="सबैभन्दा प्रयोग हुने सेवाहरू" data-en="Most-used services">सबैभन्दा प्रयोग हुने सेवाहरू</h2>
+    <div class="grid">
+      <a class="card" href="/search?q=e-passport"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-passport"></use></svg></div><h3 data-ne="ई-राहदानी" data-en="e-Passport">ई-राहदानी</h3><p data-ne="मेसिन-रिडेबल राहदानीको आवेदन, समय र स्थिति।" data-en="Apply, book appointments and track your machine-readable passport.">मेसिन-रिडेबल राहदानीको आवेदन, समय र स्थिति।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=national%20id"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-id"></use></svg></div><h3 data-ne="राष्ट्रिय परिचयपत्र" data-en="National Identity Card">राष्ट्रिय परिचयपत्र</h3><p data-ne="राष्ट्रिय परिचयपत्र दर्ता र वितरण स्थिति।" data-en="Enroll for the National ID and check distribution status.">राष्ट्रिय परिचयपत्र दर्ता र वितरण स्थिति।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=pan%20tax"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-tax"></use></svg></div><h3 data-ne="कर तथा प्यान" data-en="Tax & PAN (IRD)">कर तथा प्यान</h3><p data-ne="प्यान दर्ता, भ्याट र आयकर अनलाइन।" data-en="Register PAN, file VAT and income-tax returns online.">प्यान दर्ता, भ्याट र आयकर अनलाइन।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=land%20records"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-land"></use></svg></div><h3 data-ne="मेरो कित्ता (जग्गा)" data-en="Land Records (Mero Kitta)">मेरो कित्ता (जग्गा)</h3><p data-ne="कित्ता नक्सा र जग्गा स्वामित्व रेकर्ड।" data-en="View parcel maps and land-ownership records securely.">कित्ता नक्सा र जग्गा स्वामित्व रेकर्ड।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=visa"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-visa"></use></svg></div><h3 data-ne="भिसा तथा अध्यागमन" data-en="Visa & Immigration">भिसा तथा अध्यागमन</h3><p data-ne="पर्यटक भिसा, ट्रेकिङ अनुमति र अध्यागमन।" data-en="Tourist visa, trekking permits and immigration services.">पर्यटक भिसा, ट्रेकिङ अनुमति र अध्यागमन।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=driving%20license"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-license"></use></svg></div><h3 data-ne="सवारी तथा लाइसेन्स" data-en="Vehicle & Licence (DoTM)">सवारी तथा लाइसेन्स</h3><p data-ne="स्मार्ट लाइसेन्स, ब्लुबुक नवीकरण र रुट परमिट।" data-en="Smart driving licence, bluebook renewal and route permits.">स्मार्ट लाइसेन्स, ब्लुबुक नवीकरण र रुट परमिट।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=company%20registration"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-company"></use></svg></div><h3 data-ne="कम्पनी दर्ता" data-en="Business Registration">कम्पनी दर्ता</h3><p data-ne="कम्पनी रजिस्ट्रारको कार्यालयमा कम्पनी दर्ता।" data-en="Register a company with the Office of the Company Registrar.">कम्पनी रजिस्ट्रारको कार्यालयमा कम्पनी दर्ता।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+      <a class="card" href="/search?q=nagarik%20app"><div class="ic"><svg class="svi" aria-hidden="true"><use href="#i-app"></use></svg></div><h3 data-ne="नागरिक एप" data-en="Nagarik App">नागरिक एप</h3><p data-ne="सरकारी सेवा तपाईंको हातमा — एउटै नागरिक एप।" data-en="Government services in your pocket — one citizen app.">सरकारी सेवा तपाईंको हातमा — एउटै नागरिक एप।</p><span class="soon" data-ne="चाँडै" data-en="Soon">चाँडै</span></a>
+    </div>
+  </section>
+
+  <section id="pm-message" aria-labelledby="pm-h">
+    <p class="sec-tag" data-ne="सिंहदरबारबाट" data-en="From Singha Durbar">सिंहदरबारबाट</p>
+    <h2 id="pm-h" data-ne="सम्माननीय प्रधानमन्त्रीको सन्देश" data-en="Message from the Right Honourable Prime Minister">सम्माननीय प्रधानमन्त्रीको सन्देश</h2>
+    <div class="pm">
+      <img class="pm-photo" src="/assets/pm-portrait.jpg" width="200" height="240" alt="Official portrait of the Prime Minister / प्रधानमन्त्रीको आधिकारिक तस्बिर" loading="lazy" decoding="async">
+      <div>
+        <blockquote class="only-ne" lang="ne">प्रिय दाजुभाइ तथा दिदीबहिनी, बुबा–आमाहरू। यो पोर्टल तपाईंको हो। हाम्रो संकल्प स्पष्ट छ — पारदर्शी, छिटो र भ्रष्टाचारमुक्त सेवा प्रवाह। सरकार जनताको ढोकामा होइन, जनताको हत्केलामा पुग्नुपर्छ। तपाईंको एउटा खोजबाट सिंगो सिंहदरबार खुल्छ।</blockquote>
+        <blockquote class="en only-en">Dear citizens, this portal belongs to you. Our resolve is clear — transparent, fast and corruption-free service delivery. Government must reach not just your doorstep, but the palm of your hand. One search opens all of Singha Durbar.</blockquote>
+        <div class="pm-sign">
+          <strong data-ne="सम्माननीय बालेन्द्र शाह" data-en="Rt. Hon. Balendra Shah">सम्माननीय बालेन्द्र शाह</strong>
+          <span data-ne="नेपालका प्रधानमन्त्री" data-en="Prime Minister of Nepal">नेपालका प्रधानमन्त्री</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ministries" aria-labelledby="min-h">
+    <p class="sec-tag" data-ne="सरकारको संरचना" data-en="Structure of Government">सरकारको संरचना</p>
+    <h2 id="min-h" data-ne="मन्त्रालय तथा संवैधानिक निकाय" data-en="Ministries & Constitutional Bodies">मन्त्रालय तथा संवैधानिक निकाय</h2>
+    <div class="grid">
+      <a class="card" href="https://www.opmcm.gov.np/"><div class="ic">🏛️</div><h3>OPMCM</h3><p data-ne="प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालय।" data-en="Office of the Prime Minister & Council of Ministers.">प्रधानमन्त्री तथा मन्त्रिपरिषद्को कार्यालय।</p></a>
+      <a class="card" href="https://mofa.gov.np/"><div class="ic">🌐</div><h3 data-ne="परराष्ट्र मन्त्रालय" data-en="Foreign Affairs">परराष्ट्र मन्त्रालय</h3><p data-ne="कूटनीति, विदेश नियोग र राहदानी सेवा।" data-en="Diplomacy, missions abroad and consular services.">कूटनीति, विदेश नियोग र राहदानी सेवा।</p></a>
+      <a class="card" href="https://mof.gov.np/"><div class="ic">💰</div><h3 data-ne="अर्थ मन्त्रालय" data-en="Finance">अर्थ मन्त्रालय</h3><p data-ne="बजेट, राजस्व र आर्थिक नीति।" data-en="Budget, revenue and economic policy.">बजेट, राजस्व र आर्थिक नीति।</p></a>
+      <a class="card" href="https://moha.gov.np/"><div class="ic">🛡️</div><h3 data-ne="गृह मन्त्रालय" data-en="Home Affairs">गृह मन्त्रालय</h3><p data-ne="नागरिकता, सुरक्षा र विपद् व्यवस्थापन।" data-en="Citizenship, security and disaster management.">नागरिकता, सुरक्षा र विपद् व्यवस्थापन।</p></a>
+      <a class="card" href="https://mohp.gov.np/"><div class="ic">🏥</div><h3 data-ne="स्वास्थ्य मन्त्रालय" data-en="Health & Population">स्वास्थ्य मन्त्रालय</h3><p data-ne="अस्पताल, जनस्वास्थ्य र बीमा।" data-en="Hospitals, public health and insurance.">अस्पताल, जनस्वास्थ्य र बीमा।</p></a>
+      <a class="card" href="https://moest.gov.np/"><div class="ic">🎓</div><h3 data-ne="शिक्षा मन्त्रालय" data-en="Education, S&amp;T">शिक्षा मन्त्रालय</h3><p data-ne="विद्यालय, विश्वविद्यालय र छात्रवृत्ति।" data-en="Schools, universities and scholarships.">विद्यालय, विश्वविद्यालय र छात्रवृत्ति।</p></a>
+      <a class="card" href="https://mocit.gov.np/"><div class="ic">📡</div><h3 data-ne="सञ्चार तथा सूचना प्रविधि" data-en="Communication & IT">सञ्चार तथा सूचना प्रविधि</h3><p data-ne="डिजिटल नेपाल फ्रेमवर्क र दूरसञ्चार।" data-en="Digital Nepal framework and telecom.">डिजिटल नेपाल फ्रेमवर्क र दूरसञ्चार।</p></a>
+      <a class="card" href="/ministries"><div class="ic">➕</div><h3 data-ne="सबै मन्त्रालय" data-en="All Ministries">सबै मन्त्रालय</h3><p data-ne="सम्पूर्ण संघीय निर्देशिका हेर्नुहोस्।" data-en="Browse the complete federal directory.">सम्पूर्ण संघीय निर्देशिका हेर्नुहोस्।</p></a>
+    </div>
+  </section>
+
+  <section id="govmap" aria-labelledby="gov-h">
+    <p class="sec-tag" data-ne="अन्तरक्रियात्मक नक्सा" data-en="Interactive map">अन्तरक्रियात्मक नक्सा</p>
+    <h2 id="gov-h" data-ne="सरकारको संरचना — सबै निकाय एकै ठाउँमा" data-en="Government Structure — every body in one place">सरकारको संरचना — सबै निकाय एकै ठाउँमा</h2>
+    <p class="sec-lead" data-ne="प्रधानमन्त्री कार्यालयदेखि हरेक मन्त्रालय र संवैधानिक निकायसम्म। कुनै पनि निकायमा क्लिक गरी विवरण र सेवाहरू हेर्नुहोस्; ▾ थिचेर सेवाहरू खोल्नुहोस्।"
+       data-en="From the Office of the PM to every ministry and constitutional body. Click any body to preview its details and services; press ▾ to expand its services.">प्रधानमन्त्री कार्यालयदेखि हरेक मन्त्रालय र संवैधानिक निकायसम्म।</p>
+    <div class="govmap-tree" id="govmapTree">
+      <noscript>
+        <p data-ne="अन्तरक्रियात्मक नक्साका लागि जाभास्क्रिप्ट चाहिन्छ।" data-en="The interactive map needs JavaScript.">अन्तरक्रियात्मक नक्साका लागि जाभास्क्रिप्ट चाहिन्छ।</p>
+        <p><a href="/ministries" data-ne="सबै मन्त्रालयको निर्देशिका हेर्नुहोस् →" data-en="Browse the full ministry directory →">सबै मन्त्रालयको निर्देशिका हेर्नुहोस् →</a></p>
+      </noscript>
+    </div>
+  </section>
+</main>
+
+<div class="drawer-ov" id="drawerOv" hidden></div>
+<aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawerTitle" inert>
+  <button type="button" class="drawer-x" id="drawerX" aria-label="बन्द गर्नुहोस् / Close">×</button>
+  <div class="drawer-body" id="drawerBody"></div>
+</aside>
+
+<footer>
+  <div class="foot-col">
+    <h4 data-ne="नेपाल सरकार" data-en="Government of Nepal">नेपाल सरकार</h4>
+    <ul><li data-ne="सिंहदरबार, काठमाडौँ" data-en="Singha Durbar, Kathmandu">सिंहदरबार, काठमाडौँ</li><li><a href="mailto:info@nepal.gov.np">info@nepal.gov.np</a></li><li>Hello Sarkar: 1111</li></ul>
+    <span class="gov-secure" data-ne="🔒 आधिकारिक .gov.np — नेपालमा होस्ट गरिएको" data-en="🔒 Official .gov.np — hosted in Nepal">🔒 आधिकारिक .gov.np — नेपालमा होस्ट गरिएको</span>
+  </div>
+  <div class="foot-col">
+    <h4 data-ne="द्रुत लिंक" data-en="Quick Links">द्रुत लिंक</h4>
+    <ul><li><a href="/constitution" data-ne="नेपालको संविधान" data-en="Constitution of Nepal">नेपालको संविधान</a></li><li><a href="/rti" data-ne="सूचनाको हक" data-en="Right to Information">सूचनाको हक</a></li><li><a href="/tenders" data-ne="सार्वजनिक खरिद / टेन्डर" data-en="Public Procurement / Tenders">सार्वजनिक खरिद / टेन्डर</a></li><li><a href="/careers" data-ne="रिक्त पद (लोक सेवा)" data-en="Vacancies (Lok Sewa)">रिक्त पद (लोक सेवा)</a></li><li><a href="/govvisitreg" data-ne="आगन्तुक दर्ता" data-en="Visitor Registration">आगन्तुक दर्ता</a></li></ul>
+  </div>
+  <div class="foot-col">
+    <h4 data-ne="पारदर्शिता" data-en="Transparency">पारदर्शिता</h4>
+    <ul><li><a href="/transparency" data-ne="पारदर्शिता र सूचना" data-en="Transparency & disclosure">पारदर्शिता र सूचना</a></li><li><a href="/privacy" data-ne="गोपनीयता नीति" data-en="Privacy Policy">गोपनीयता नीति</a></li><li><a href="/accessibility" data-ne="पहुँच (WCAG 2.2 AA)" data-en="Accessibility (WCAG 2.2 AA)">पहुँच (WCAG 2.2 AA)</a></li><li><a href="/credits" data-ne="फोटो श्रेय" data-en="Photo credits">फोटो श्रेय</a></li><li><a href="/security-policy" data-ne="सुरक्षा प्रकटीकरण नीति" data-en="Security disclosure policy">सुरक्षा प्रकटीकरण नीति</a></li><li><a href="/feedback" data-ne="नागरिक प्रतिक्रिया" data-en="Citizen Feedback">नागरिक प्रतिक्रिया</a></li></ul>
+  </div>
+  <div class="foot-col" style="align-self:end">© <span id="yr">2026</span> Government of Nepal · नेपाल सरकार</div>
+</footer>
+
+<script src="/assets/app.js?v=UyuzveHBeb" integrity="sha384-UyuzveHBebUiMTQCps12vWTnsw1FLqb0e0OIDfkL5WUQirRrxhBXkJu0IrCHEnIM" crossorigin="anonymous"></script>
+</body>
+</html>

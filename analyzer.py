@@ -21,8 +21,8 @@ def analyse_html_file(file_path):
         headings = sum(len(soup.find_all(f"h{i}")) for i in range(1, 7))
 
         # count the word frequency
-        words = re.findall(r"\b[a-zA-Z]+\b", text.lower())
-        word_frequency = Counter(words)
+        words_count = re.findall(r"\b[a-zA-Z]+\b", text.lower())
+        word_frequency = Counter(words_count)
 
         # top 10 frequent words 
 
