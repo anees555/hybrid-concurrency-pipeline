@@ -1,9 +1,11 @@
 import asyncio, multiprocessing, threading, aiohttp
 import requests
 from concurrent.futures import ThreadPoolExecutor
+from concurrent.futures import ProcessPoolExecutor
 from downloader import download_file
 from file_manager import read_urls, save_file
 from analyzer import analyse_html_file
+from report import generate_report
 import time
 
 
@@ -31,23 +33,33 @@ async def download_all_urls(urls):
     
 def save_all(html_pages):
     time3 = time.perf_counter()
+    saved_files = []
     with ThreadPoolExecutor() as executor:
         futures = []
-        for index, html in enumerate(html_pages, start=1):
+        urls = read_urls("urls.txt")
+        for index, (url, html) in enumerate(zip(urls, html_pages), start=1):
             if isinstance(html, Exception):
-                print(f"Skipping failed download: {html}")
+                print(f"Skipping failed download for {url}: {html}")
                 continue
-            futures.append(executor.submit(save_file, html, index))
+            futures.append(executor.submit(save_file, html, url, index))
         for future in futures:
-            future.result()
+            saved_files.append(future.result())
     time4 = time.perf_counter()
     print(f"Time take for saving: {time4 - time3} seconds")
+    return saved_files
+
+def analyze_all(saved_files):
+    with ProcessPoolExecutor() as executor:
+        return list(executor.map(analyse_html_file, saved_files))
 
 
 async def main():
     urls = read_urls("urls.txt")
     html_pages = await download_all_urls(urls)
-    save_all(html_pages)
+    saved_files = save_all(html_pages)
+    results = analyze_all(saved_files)
+    report_path = generate_report(results)
+    print(f"Final report available at: {report_path}")
 
 
 if __name__ == "__main__":

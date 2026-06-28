@@ -1,0 +1,19 @@
+Concurrent Web Pipeline Report
+Files analyzed: 5
+Total words: 2558
+Total links: 497
+Total images: 39
+Total headings: 71
+Total file size: 907738 bytes
+
+Per-file details:
+- www_python_org.html: words=1003, links=215, images=1, headings=14, size=53580 bytes
+  Top words: python (58), the (21), and (21), to (16), a (16), for (15), of (12), news (11), events (11), more (11)
+- www_geeksforgeeks_org.html: words=215, links=90, images=12, headings=3, size=186962 bytes
+  Top words: to (6), with (6), interested (6), geeksexplore (6), and (5), course (5), in (3), ml (3), data (3), geeksforgeeks (2)
+- psc_gov_np.html: words=3, links=0, images=0, headings=0, size=2816 bytes
+  Top words: public (1), service (1), commission (1)
+- www_nepal_gov_np.html: words=406, links=49, images=2, headings=24, size=98727 bytes
+  Top words: of (4), government (3), nepal (3), gov (3), one (2), search (2), service (2), beta (2), np (2), your (2)
+- github_com.html: words=931, links=143, images=24, headings=30, size=565653 bytes
+  Top words: and (34), github (30), to (29), your (26), code (20), with (16), the (16), copilot (14), you (11), in (11)
